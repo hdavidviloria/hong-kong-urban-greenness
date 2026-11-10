@@ -1,0 +1,9 @@
+# Supported baseline: Python 3.11 or 3.12. Validation status: docs/VERIFICATION.md.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.8.4
+rasterio==1.4.3
+affine==2.4.0
+tifffile==2024.8.30
+Pillow==10.4.0

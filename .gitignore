@@ -1,0 +1,31 @@
+# Never commit authentication, local environment or private account metadata.
+.env
+.env.*
+!.env.example
+*credentials*
+*token*.json
+client_secret*.json
+service-account*.json
+*.pem
+*.key
+.venv/
+.venv*/
+.python_deps/
+__pycache__/
+*.py[cod]
+.DS_Store
+.mplconfig/
+.matplotlib/
+*.log
+# Raw imagery, documents, staging downloads, and generated archives are excluded.
+*.tif
+*.tiff
+*.zip
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+phase2_analysis/work/
+outputs/nov10_independent_audit/independent_imagery/
+outputs/01_scope/source_hksar_18_district_boundary.json
+outputs/01_scope/approved_or_provisional_areas.geojson

@@ -1,0 +1,6 @@
+check_id,method_or_dataset,what_was_checked,source_file,reviewer,check_result,observed_value_or_description,fix_required,recheck_status
+QA-01,Sentinel-2,scene counts and season selection,,,NOT_RUN,,,NOT_RUN
+QA-02,Sentinel-2,cloud masking and coverage,,,NOT_RUN,,,NOT_RUN
+QA-03,Sentinel-2,reflectance scale and NDVI formula,,,NOT_RUN,,,NOT_RUN
+QA-04,Cross-product,30m CRS and affine transform alignment,,,NOT_RUN,,,NOT_RUN
+QA-05,All outputs,reported statistics reproduced independently,,,NOT_RUN,,,NOT_RUN

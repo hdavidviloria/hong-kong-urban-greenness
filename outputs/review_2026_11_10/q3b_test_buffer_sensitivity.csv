@@ -1,0 +1,25 @@
+scenario,minimum_distance_to_scenario_training_m,index,original_test_n,retained_test_n,removed_test_n,positive_n,negative_n,retained_test_superblocks,auc,balanced_accuracy,original_training_threshold,status
+grassland_vs_built,0,NDVI,426,426,0,168,258,36,0.9237956810631229,0.8231589147286822,0.3041894435882568,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,0,SAVI,426,426,0,168,258,36,0.9295173495754891,0.8483527131782946,0.1970387250185012,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,0,EVI,426,426,0,168,258,36,0.9123523440383905,0.8125692137320044,0.1983002871274948,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,0,GREEN_RED_RATIO,426,426,0,168,258,36,0.7018964562569213,0.7055647840531561,1.074324369430542,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,100,NDVI,426,417,9,163,254,36,0.9247862422105212,0.8244770784020096,0.3041894435882568,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,100,SAVI,426,417,9,163,254,36,0.931428433409014,0.850067629583112,0.1970387250185012,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,100,EVI,426,417,9,163,254,36,0.9143278102507125,0.815733539442539,0.1983002871274948,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,100,GREEN_RED_RATIO,426,417,9,163,254,36,0.6973334621515869,0.7003526399690836,1.074324369430542,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,500,NDVI,426,268,158,95,173,32,0.9247337998174627,0.8304228780042593,0.3041894435882568,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,500,SAVI,426,268,158,95,173,32,0.9364770307271068,0.8453909339823547,0.1970387250185012,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,500,EVI,426,268,158,95,173,32,0.9189534529966534,0.8107088530574993,0.1983002871274948,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+grassland_vs_built,500,GREEN_RED_RATIO,426,268,158,95,173,32,0.6683297839975662,0.6761484636446607,1.074324369430542,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,0,NDVI,873,873,0,615,258,38,0.974267347324636,0.9309037625259974,0.4877707448601723,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,0,SAVI,873,873,0,615,258,38,0.9683178924812504,0.9097655511438836,0.2847977802157402,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,0,EVI,873,873,0,615,258,38,0.9598726917501733,0.8971450179618075,0.254637970328331,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,0,GREEN_RED_RATIO,873,873,0,615,258,38,0.9000724774689607,0.8657402155416902,1.1112793135643004,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,100,NDVI,873,858,15,604,254,38,0.9748983156906711,0.9333315951400114,0.4877707448601723,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,100,SAVI,873,858,15,604,254,38,0.9691883506283568,0.9118084163320644,0.2847977802157402,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,100,EVI,873,858,15,604,254,38,0.9609036867080357,0.8990392136413412,0.254637970328331,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,100,GREEN_RED_RATIO,873,858,15,604,254,38,0.9014216248631173,0.866682744954894,1.1112793135643004,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,500,NDVI,873,503,370,346,157,34,0.9760502190640993,0.9329093185081551,0.4877707448601723,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,500,SAVI,873,503,370,346,157,34,0.9706196384521925,0.9204926180921174,0.2847977802157402,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,500,EVI,873,503,370,346,157,34,0.9621147969515114,0.9016512646809764,0.254637970328331,exploratory restricted-test sensitivity; thresholds unchanged; no inference
+tree_or_grass_vs_built,500,GREEN_RED_RATIO,873,503,370,346,157,34,0.9043389418651744,0.8649626302418909,1.1112793135643004,exploratory restricted-test sensitivity; thresholds unchanged; no inference

@@ -1,0 +1,13 @@
+scenario,index_a,index_b,auc_difference_a_minus_b,ci95_low,ci95_high,test_n,test_superblocks,valid_replicates,seed,bootstrap_repetitions,method
+grassland_vs_built,NDVI,SAVI,-0.005721668512366218,-0.016688917676070402,0.006805900669006696,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+grassland_vs_built,NDVI,EVI,0.011443337024732436,-0.002511288948375176,0.027666253737544534,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+grassland_vs_built,NDVI,GREEN_RED_RATIO,0.2218992248062016,0.15543967545818774,0.29143258606242156,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+grassland_vs_built,SAVI,EVI,0.017165005537098654,0.008671133954088786,0.026502499080282765,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+grassland_vs_built,SAVI,GREEN_RED_RATIO,0.22762089331856783,0.15623245097992727,0.30241203677080686,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+grassland_vs_built,EVI,GREEN_RED_RATIO,0.21045588778146918,0.14013896563871442,0.28365125906351696,426,36,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,NDVI,SAVI,0.005949454843385604,0.000842490250853148,0.011222478512684595,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,NDVI,EVI,0.014394655574462734,0.007628545123223149,0.021552858161312097,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,NDVI,GREEN_RED_RATIO,0.07419486985567536,0.0527994725810904,0.09707147476259928,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,SAVI,EVI,0.00844520073107713,0.0049296346112936125,0.012625418990287584,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,SAVI,GREEN_RED_RATIO,0.06824541501228976,0.04570459436333607,0.09195784638076074,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"
+tree_or_grass_vs_built,EVI,GREEN_RED_RATIO,0.05980021428121263,0.03837978190649661,0.0825459848153368,873,38,5000,908310,5000,"paired 2 km held-out superblock percentile bootstrap; exploratory, no multiplicity adjustment"

@@ -1,0 +1,2 @@
+evidence_id,file_path,evidence_type,created_utc,region_id,dataset_id,start_inclusive,end_exclusive,spatial_resolution_m,source_script,source_export_id,caption,validation_status,notes
+EV-03,outputs/03_evidence/pilot_true_color.png,API_GENERATED_MAP,,,,,,,,,Pilot true colour,NOT_RUN,Not a screenshot unless captured from UI

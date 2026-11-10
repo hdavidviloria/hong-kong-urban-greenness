@@ -1,0 +1,812 @@
+[
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2019,
+    "description": "CCST9083_hong_kong_island_2019_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2019_S2_10m.tif",
+        "size": "72363797",
+        "md5Checksum": "2428a89bc4d3dbd16913e4e9b5f5028b",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2019,
+    "description": "CCST9083_hong_kong_island_2019_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2019_S2_L8_aligned_30m.tif",
+        "size": "5628298",
+        "md5Checksum": "baf4f2a1d304c8e296271a0c4b740473",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2020,
+    "description": "CCST9083_hong_kong_island_2020_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2020_S2_10m.tif",
+        "size": "72597406",
+        "md5Checksum": "9a6d72a9c05737cf44bf66d2ff7943c6",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2020,
+    "description": "CCST9083_hong_kong_island_2020_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2020_S2_L8_aligned_30m.tif",
+        "size": "5109101",
+        "md5Checksum": "b342cb9ed5b6afa2fbac17abeae04b50",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2021,
+    "description": "CCST9083_hong_kong_island_2021_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2021_S2_10m.tif",
+        "size": "71827309",
+        "md5Checksum": "339afaf9839d4f7a867e39fa2756da5c",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2021,
+    "description": "CCST9083_hong_kong_island_2021_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2021_S2_L8_aligned_30m.tif",
+        "size": "5368248",
+        "md5Checksum": "8a9bfe0fcb53d4bf6c337b4cea182e35",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2022,
+    "description": "CCST9083_hong_kong_island_2022_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2022_S2_10m.tif",
+        "size": "70822466",
+        "md5Checksum": "cf83a508496e55db7db7b14a721c42eb",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2022,
+    "description": "CCST9083_hong_kong_island_2022_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2022_S2_L8_aligned_30m.tif",
+        "size": "5172386",
+        "md5Checksum": "cf96b16eb9fe0e38f6d7a77f2893a837",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2023,
+    "description": "CCST9083_hong_kong_island_2023_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2023_S2_10m.tif",
+        "size": "71951810",
+        "md5Checksum": "e69af6ebc3f2c826d5c5482699beeafc",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2023,
+    "description": "CCST9083_hong_kong_island_2023_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2023_S2_L8_aligned_30m.tif",
+        "size": "5339088",
+        "md5Checksum": "61292c45a84d3efc140ef8a34bde85bc",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2024,
+    "description": "CCST9083_hong_kong_island_2024_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2024_S2_10m.tif",
+        "size": "72564477",
+        "md5Checksum": "041ea54d73f059c3f88ef2cec69bbde1",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2024,
+    "description": "CCST9083_hong_kong_island_2024_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2024_S2_L8_aligned_30m.tif",
+        "size": "6219858",
+        "md5Checksum": "99d8b095e7c3ceeaeea601a602ba228b",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "hong_kong_island",
+    "year": 2025,
+    "description": "CCST9083_hong_kong_island_2025_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2025_S2_10m.tif",
+        "size": "71883991",
+        "md5Checksum": "0a77404346274f07a6c421682e418f75",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "hong_kong_island",
+    "year": 2025,
+    "description": "CCST9083_hong_kong_island_2025_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_2025_S2_L8_aligned_30m.tif",
+        "size": "4859664",
+        "md5Checksum": "f3659d5353fa7496dc66181a6ff3f8eb",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "WORLDCOVER_REFERENCE_2021",
+    "region_id": "hong_kong_island",
+    "year": 2021,
+    "description": "CCST9083_hong_kong_island_WorldCover_2021_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_hong_kong_island_WorldCover_2021_10m.tif",
+        "size": "991513",
+        "md5Checksum": "2beaf3fbdce7512a02a82995ba275422",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2019,
+    "description": "CCST9083_sha_tin_district_2019_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2019_S2_10m.tif",
+        "size": "35603338",
+        "md5Checksum": "b464d9846d7641f7ea9eb0ecf007d45a",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2019,
+    "description": "CCST9083_sha_tin_district_2019_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2019_S2_L8_aligned_30m.tif",
+        "size": "2994568",
+        "md5Checksum": "075999d6f35ca2a8c1d88beb1b85c619",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2020,
+    "description": "CCST9083_sha_tin_district_2020_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2020_S2_10m.tif",
+        "size": "35616544",
+        "md5Checksum": "abe1818880aa7919f85125752afa6292",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2020,
+    "description": "CCST9083_sha_tin_district_2020_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2020_S2_L8_aligned_30m.tif",
+        "size": "2948296",
+        "md5Checksum": "4ef74a6300e1365f99a7589386747d28",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2021,
+    "description": "CCST9083_sha_tin_district_2021_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2021_S2_10m.tif",
+        "size": "35270157",
+        "md5Checksum": "bd9ce836fba9bd74882a37622d35c5a5",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2021,
+    "description": "CCST9083_sha_tin_district_2021_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2021_S2_L8_aligned_30m.tif",
+        "size": "2996020",
+        "md5Checksum": "f5a568f36faf338eaf5615ecd5933961",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2022,
+    "description": "CCST9083_sha_tin_district_2022_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2022_S2_10m.tif",
+        "size": "35193219",
+        "md5Checksum": "614ef7a886a20b88a27414333357a718",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2022,
+    "description": "CCST9083_sha_tin_district_2022_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2022_S2_L8_aligned_30m.tif",
+        "size": "3032936",
+        "md5Checksum": "35e87b2dd92d6a30db1c9b34d41ae404",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2023,
+    "description": "CCST9083_sha_tin_district_2023_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2023_S2_10m.tif",
+        "size": "35453749",
+        "md5Checksum": "a8846330909837bf19ff64d7d8017f12",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2023,
+    "description": "CCST9083_sha_tin_district_2023_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2023_S2_L8_aligned_30m.tif",
+        "size": "3015803",
+        "md5Checksum": "211b3845aab35c1d59980cdcc68cddf4",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2024,
+    "description": "CCST9083_sha_tin_district_2024_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2024_S2_10m.tif",
+        "size": "35536277",
+        "md5Checksum": "56f11a117628a9db7073e14bf25f4fa5",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2024,
+    "description": "CCST9083_sha_tin_district_2024_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2024_S2_L8_aligned_30m.tif",
+        "size": "3016156",
+        "md5Checksum": "dc4e27696c97f06eef3d910bdfc67bed",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "sha_tin_district",
+    "year": 2025,
+    "description": "CCST9083_sha_tin_district_2025_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2025_S2_10m.tif",
+        "size": "34952374",
+        "md5Checksum": "d92bc0ce51692fc67c5d81cb0be8a918",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "sha_tin_district",
+    "year": 2025,
+    "description": "CCST9083_sha_tin_district_2025_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_2025_S2_L8_aligned_30m.tif",
+        "size": "2949364",
+        "md5Checksum": "1e16868c0a72fb43f714b4fbbc56ef13",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "WORLDCOVER_REFERENCE_2021",
+    "region_id": "sha_tin_district",
+    "year": 2021,
+    "description": "CCST9083_sha_tin_district_WorldCover_2021_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_sha_tin_district_WorldCover_2021_10m.tif",
+        "size": "558927",
+        "md5Checksum": "c05c038a5f87b31d18b08f327f62bfc3",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2019,
+    "description": "CCST9083_yuen_long_district_2019_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2019_S2_10m.tif",
+        "size": "89920757",
+        "md5Checksum": "14b3c4ea672138dab6db5cd8a8914974",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2019,
+    "description": "CCST9083_yuen_long_district_2019_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2019_S2_L8_aligned_30m.tif",
+        "size": "9962846",
+        "md5Checksum": "32f8702fc8993f005ca997493c1f9bec",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2020,
+    "description": "CCST9083_yuen_long_district_2020_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2020_S2_10m.tif",
+        "size": "89861474",
+        "md5Checksum": "7615d269228c07c2528f8d98169a3714",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2020,
+    "description": "CCST9083_yuen_long_district_2020_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2020_S2_L8_aligned_30m.tif",
+        "size": "9676043",
+        "md5Checksum": "e5b6bd3c19914bcca181b2dfa157b3f8",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2021,
+    "description": "CCST9083_yuen_long_district_2021_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2021_S2_10m.tif",
+        "size": "90316019",
+        "md5Checksum": "33cabd988b2e85a4a90d44ba37de8677",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2021,
+    "description": "CCST9083_yuen_long_district_2021_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2021_S2_L8_aligned_30m.tif",
+        "size": "10072415",
+        "md5Checksum": "032ec764d7df7c5439782875721ad874",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2022,
+    "description": "CCST9083_yuen_long_district_2022_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2022_S2_10m.tif",
+        "size": "89986140",
+        "md5Checksum": "33ccf3ee960464be138c4de1526cb04b",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2022,
+    "description": "CCST9083_yuen_long_district_2022_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2022_S2_L8_aligned_30m.tif",
+        "size": "9856786",
+        "md5Checksum": "2b76142ee7dbf4e1c2fc10d7faa84bbd",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2023,
+    "description": "CCST9083_yuen_long_district_2023_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2023_S2_10m.tif",
+        "size": "89729309",
+        "md5Checksum": "9143f3f0a84f9f0f1f01d72fc99c7c2b",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2023,
+    "description": "CCST9083_yuen_long_district_2023_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2023_S2_L8_aligned_30m.tif",
+        "size": "10004551",
+        "md5Checksum": "919b3e2b12d43e102727d41d6168d2cc",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2024,
+    "description": "CCST9083_yuen_long_district_2024_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2024_S2_10m.tif",
+        "size": "89824053",
+        "md5Checksum": "4ec2818dfc05f06f7e8a3094da84eedd",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2024,
+    "description": "CCST9083_yuen_long_district_2024_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2024_S2_L8_aligned_30m.tif",
+        "size": "10004889",
+        "md5Checksum": "8e1565c00dd83ef2816065d0b3be4c8e",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_NATIVE_10M",
+    "region_id": "yuen_long_district",
+    "year": 2025,
+    "description": "CCST9083_yuen_long_district_2025_S2_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2025_S2_10m.tif",
+        "size": "90272604",
+        "md5Checksum": "1e130d394507c1b479c793cebe540bce",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "S2_L8_ALIGNED_30M",
+    "region_id": "yuen_long_district",
+    "year": 2025,
+    "description": "CCST9083_yuen_long_district_2025_S2_L8_aligned_30m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_2025_S2_L8_aligned_30m.tif",
+        "size": "8953760",
+        "md5Checksum": "1105ef118dcd3fa7af800b0dbc7916c7",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  },
+  {
+    "product": "WORLDCOVER_REFERENCE_2021",
+    "region_id": "yuen_long_district",
+    "year": 2021,
+    "description": "CCST9083_yuen_long_district_WorldCover_2021_10m",
+    "task_state": "COMPLETED",
+    "output_verified": true,
+    "task_id": "REDACTED_PUBLIC_SNAPSHOT",
+    "drive_files": [
+      {
+        "name": "CCST9083_yuen_long_district_WorldCover_2021_10m.tif",
+        "size": "1936077",
+        "md5Checksum": "0214f37a4c45ace4c2ab344402d24c32",
+        "mimeType": "image/tiff",
+        "id": "REDACTED_PUBLIC_SNAPSHOT"
+      }
+    ]
+  }
+]

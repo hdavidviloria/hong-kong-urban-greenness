@@ -1,0 +1,188 @@
+{
+  "hong_kong_island": {
+    "shape": [
+      1211,
+      2038
+    ],
+    "crs": "EPSG:32650",
+    "transform": [
+      10.0,
+      0.0,
+      202170.0,
+      0.0,
+      -10.0,
+      2468740.0
+    ],
+    "grids_identical": true,
+    "CCST9083_hong_kong_island_2021_S2_10m.tif_checksum_match": true,
+    "CCST9083_hong_kong_island_WorldCover_2021_10m.tif_checksum_match": true,
+    "formula_checks": {
+      "NDVI": {
+        "n_finite": 1526474,
+        "max_abs_error": 6.295887633456232e-08,
+        "p99_abs_error": 4.2101151506157607e-08
+      },
+      "SAVI": {
+        "n_finite": 1526796,
+        "max_abs_error": 5.41998779191033e-08,
+        "p99_abs_error": 3.5262279937664514e-08
+      },
+      "EVI": {
+        "n_finite": 1526697,
+        "max_abs_error": 3.5627477066313418e-06,
+        "p99_abs_error": 4.3900347845848846e-08
+      },
+      "GREEN_RED_RATIO": {
+        "n_finite": 1525920,
+        "max_abs_error": 4.16771098077362e-07,
+        "p99_abs_error": 2.555057885267331e-07
+      }
+    },
+    "Q3B_sample_checks": {
+      "n_samples": 762,
+      "mismatches": {
+        "label": 0,
+        "purity": 0,
+        "coordinates": 0,
+        "indices": 0,
+        "rowcol": 0
+      }
+    },
+    "Q2_checks": {
+      "n_audited_blocks": 680,
+      "count_mismatches": [],
+      "2021_mean_or_count_mismatches": []
+    },
+    "cross_split_nearest_m": {
+      "min": 40.0,
+      "median": 523.545604508337,
+      "n_test_with_train_within_100m": 3,
+      "n_test_with_train_within_500m": 75,
+      "n_test": 161
+    }
+  },
+  "sha_tin_district": {
+    "shape": [
+      1036,
+      1176
+    ],
+    "crs": "EPSG:32650",
+    "transform": [
+      10.0,
+      0.0,
+      205570.0,
+      0.0,
+      -10.0,
+      2484060.0
+    ],
+    "grids_identical": true,
+    "CCST9083_sha_tin_district_2021_S2_10m.tif_checksum_match": true,
+    "CCST9083_sha_tin_district_WorldCover_2021_10m.tif_checksum_match": true,
+    "formula_checks": {
+      "NDVI": {
+        "n_finite": 705557,
+        "max_abs_error": 6.477452507702708e-08,
+        "p99_abs_error": 3.918053056661817e-08
+      },
+      "SAVI": {
+        "n_finite": 746158,
+        "max_abs_error": 5.593744123108535e-08,
+        "p99_abs_error": 3.728602882779885e-08
+      },
+      "EVI": {
+        "n_finite": 746116,
+        "max_abs_error": 7.594105675412521e-07,
+        "p99_abs_error": 4.537936226234329e-08
+      },
+      "GREEN_RED_RATIO": {
+        "n_finite": 726471,
+        "max_abs_error": 4.1062406985759026e-07,
+        "p99_abs_error": 1.9492693086320463e-07
+      }
+    },
+    "Q3B_sample_checks": {
+      "n_samples": 577,
+      "mismatches": {
+        "label": 0,
+        "purity": 0,
+        "coordinates": 0,
+        "indices": 0,
+        "rowcol": 0
+      }
+    },
+    "Q2_checks": {
+      "n_audited_blocks": 347,
+      "count_mismatches": [],
+      "2021_mean_or_count_mismatches": []
+    },
+    "cross_split_nearest_m": {
+      "min": 10.0,
+      "median": 599.0826320300064,
+      "n_test_with_train_within_100m": 4,
+      "n_test_with_train_within_500m": 102,
+      "n_test": 257
+    }
+  },
+  "yuen_long_district": {
+    "shape": [
+      1531,
+      2622
+    ],
+    "crs": "EPSG:32650",
+    "transform": [
+      10.0,
+      0.0,
+      178220.0,
+      0.0,
+      -10.0,
+      2494380.0
+    ],
+    "grids_identical": true,
+    "CCST9083_yuen_long_district_2021_S2_10m.tif_checksum_match": true,
+    "CCST9083_yuen_long_district_WorldCover_2021_10m.tif_checksum_match": true,
+    "formula_checks": {
+      "NDVI": {
+        "n_finite": 1892387,
+        "max_abs_error": 6.534055596585375e-08,
+        "p99_abs_error": 4.231434906243334e-08
+      },
+      "SAVI": {
+        "n_finite": 1892387,
+        "max_abs_error": 5.525322468655225e-08,
+        "p99_abs_error": 3.455300384702652e-08
+      },
+      "EVI": {
+        "n_finite": 1891547,
+        "max_abs_error": 3.746287229766665e-06,
+        "p99_abs_error": 4.434214129878105e-08
+      },
+      "GREEN_RED_RATIO": {
+        "n_finite": 1891669,
+        "max_abs_error": 3.554422796092638e-07,
+        "p99_abs_error": 1.7687010633871125e-07
+      }
+    },
+    "Q3B_sample_checks": {
+      "n_samples": 1380,
+      "mismatches": {
+        "label": 0,
+        "purity": 0,
+        "coordinates": 0,
+        "indices": 0,
+        "rowcol": 0
+      }
+    },
+    "Q2_checks": {
+      "n_audited_blocks": 850,
+      "count_mismatches": [],
+      "2021_mean_or_count_mismatches": []
+    },
+    "cross_split_nearest_m": {
+      "min": 14.142135623730951,
+      "median": 572.1887800367987,
+      "n_test_with_train_within_100m": 8,
+      "n_test_with_train_within_500m": 193,
+      "n_test": 455
+    }
+  }
+}

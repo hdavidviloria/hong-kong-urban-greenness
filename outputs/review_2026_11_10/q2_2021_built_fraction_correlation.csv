@@ -1,0 +1,4 @@
+region,year,n_blocks,pearson_built_fraction_ndvi,spearman_built_fraction_ndvi,unit,status
+hong_kong_island,2021,78,-0.980350830322213,-0.9344630269456443,one selected 500 m block,exploratory selected-block association; no p-value
+sha_tin_district,2021,49,-0.9901927679127351,-0.9648979591836735,one selected 500 m block,exploratory selected-block association; no p-value
+yuen_long_district,2021,174,-0.972774993681535,-0.9542550883652895,one selected 500 m block,exploratory selected-block association; no p-value
