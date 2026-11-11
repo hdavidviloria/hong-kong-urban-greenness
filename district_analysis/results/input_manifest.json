@@ -1,0 +1,422 @@
+[
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_WorldCover_2021_10m.tif",
+    "sha256": "a3b671293264a5c67e3b23f371e6e34609949a449ddfc7f4fc13b6498de2a3a1",
+    "bytes": 991513,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2019_S2_10m.tif",
+    "sha256": "b44302af5122adf498842bc98d53eb982aa14679539eaf7a2cc1843128f84422",
+    "bytes": 72363797,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2019_S2_L8_aligned_30m.tif",
+    "sha256": "ad14b31bb2309f83542b6f1b55a77d04c2f4527823c858187a75c7948add702d",
+    "bytes": 5628298,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2020_S2_10m.tif",
+    "sha256": "9bc5206b7ac4b19dba23f32938cfdbda51e92b2f4fece6592ca8efe416a32e66",
+    "bytes": 72597406,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2020_S2_L8_aligned_30m.tif",
+    "sha256": "ffeaf6bfb0606aaa723e9fb98bd21dec33e01ab7127bfbbf79263e90c23e13bd",
+    "bytes": 5109101,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2021_S2_10m.tif",
+    "sha256": "a24ecb1bec580851a9c08780c264c96b3d470ed8f1352bf1a2a4ddde435ea34b",
+    "bytes": 71827309,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2021_S2_L8_aligned_30m.tif",
+    "sha256": "66185b6f4c5eb00aeb77b7669e32adabe1a40fb6371bc3045290843f4fef0ece",
+    "bytes": 5368248,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2022_S2_10m.tif",
+    "sha256": "d5e52d4dc07981227284599084023f6da5330c066fed6c06cffad8934b791e4e",
+    "bytes": 70822466,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2022_S2_L8_aligned_30m.tif",
+    "sha256": "a63cfa6ea50a6241fad5c56da6a6513af88e4e8fdd026bf3ebf693d9d92fd57d",
+    "bytes": 5172386,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2023_S2_10m.tif",
+    "sha256": "c6aec0f0bd43ca794dac28e059e93fa3466b367a54e5bc99fe0198d6317caade",
+    "bytes": 71951810,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2023_S2_L8_aligned_30m.tif",
+    "sha256": "dcf1c48b5ed27d12c99309e4234464e438ddf6797c4f98a4e25970f16c58a4ab",
+    "bytes": 5339088,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2024_S2_10m.tif",
+    "sha256": "e3dc154c19ed1f1c23db9c37c3fdee85ac0382e520d54a1e27ab7090b6076c21",
+    "bytes": 72564477,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2024_S2_L8_aligned_30m.tif",
+    "sha256": "8e9ffc5448c2c0607c54cd94424304e54f78395d53b82d02c47d95d8ab50f6af",
+    "bytes": 6219858,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2025_S2_10m.tif",
+    "sha256": "8cbea0db33636f64ef773c3ec9e5e9e4b2e72a55d9a3efdac6fae42d3414f88d",
+    "bytes": 71883991,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "central_western_district",
+    "file": "CCST9083_hong_kong_island_2025_S2_L8_aligned_30m.tif",
+    "sha256": "bff44815d93ffdeaf02e5a0ff41a80c003f035e3e539ec2821c0fb231e2eca0c",
+    "bytes": 4859664,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_WorldCover2021_10m.tif",
+    "sha256": "0d46c8438db3577d0379dbf5e6c9ca57d23928e65c0174a2fbe1e99cbd817fb4",
+    "bytes": 23940,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2019_S2_native10m.tif",
+    "sha256": "d17d5faa7fc44d0f2835a4a91719f5899e555124670c540ab6cf80938ff1ce6d",
+    "bytes": 3003671,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2019_S2_L8_aligned30m.tif",
+    "sha256": "28010b123324261ef870f6c16382a7d1711fb745cfdc6c3809b93a89c1c6e494",
+    "bytes": 355070,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2020_S2_native10m.tif",
+    "sha256": "7d81715f74ee6081fbac618292239adc6791a32b7da51ee4c00223e3c01e084e",
+    "bytes": 2998693,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2020_S2_L8_aligned30m.tif",
+    "sha256": "6cea31a870dc626bac2fa074a6ec80bdea3f711b2f393bb2abfbdd00852ea459",
+    "bytes": 289936,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2021_S2_native10m.tif",
+    "sha256": "37df7e16a9363bc99255763c33c89ad3c6d8658e9435e7d4fe536c2768f13f8c",
+    "bytes": 2953959,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2021_S2_L8_aligned30m.tif",
+    "sha256": "a51d027420ad7ab16d102ff124ce1d5989044199d4f05dde43526551e9477279",
+    "bytes": 283134,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2022_S2_native10m.tif",
+    "sha256": "0ea2354dde8a3bb66aaaf38dc4343807008b975ab43199c974db4cac4b57ac6b",
+    "bytes": 2928869,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2022_S2_L8_aligned30m.tif",
+    "sha256": "ebf5a31d1affb0a327ba9ac8eba4efde51bcf483d27250cc962fe9a0ab8ab99d",
+    "bytes": 298524,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2023_S2_native10m.tif",
+    "sha256": "c51536565645fdf5c8d635b6a67095dce273b193d13f603c3b57ac5113a9dec0",
+    "bytes": 2989967,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2023_S2_L8_aligned30m.tif",
+    "sha256": "253bdb6f5d323bb09824017a6d4565abe40fe45bb7f1563ed50f657de50a18c8",
+    "bytes": 295778,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2024_S2_native10m.tif",
+    "sha256": "35cff800c1a559d0b61765061297f18e3c95332517a123e810250bf03882f4a1",
+    "bytes": 2995671,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2024_S2_L8_aligned30m.tif",
+    "sha256": "8d5052d140611a5149d92f038cc80b96105fff481027faf423e3f681831588fc",
+    "bytes": 357432,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2025_S2_native10m.tif",
+    "sha256": "c54c7fc0c356170bf6af1099895e7e1744e4f9362ae514cf58ca2f1f832e4a03",
+    "bytes": 2970149,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "yau_tsim_mong_district",
+    "file": "yau_tsim_mong_district_2025_S2_L8_aligned30m.tif",
+    "sha256": "43f444410ab47b10e414f0a2fd9155bc5ff0244ccf690e6f7ab931f61259cb95",
+    "bytes": 298032,
+    "source": "new_earth_engine_download"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_WorldCover_2021_10m.tif",
+    "sha256": "f99cab15d52688670f4b578e5613c672bd0f374c97cef07b913d8e09c5b7cd44",
+    "bytes": 558927,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2019_S2_10m.tif",
+    "sha256": "433aac2c5087a3b8143d0bda16b52751e24cce58c6c8fe53e70f05d9cab912e1",
+    "bytes": 35603338,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2019_S2_L8_aligned_30m.tif",
+    "sha256": "d48900aeca25338e286aa440315e83527ea6cfbd62eb799976d00879959f84d9",
+    "bytes": 2994568,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2020_S2_10m.tif",
+    "sha256": "c24e467ec13bb2009404e09ea16e40c825241e73371e2f0b6a746dfca0614d79",
+    "bytes": 35616544,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2020_S2_L8_aligned_30m.tif",
+    "sha256": "2e783ef8328ca6a7141a0a5ab60d85f2b2ca7595b34391515927ac1d192b00a6",
+    "bytes": 2948296,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2021_S2_10m.tif",
+    "sha256": "069d20bfbe9125827207b34a7f83838b34ac4f1c69d93c36d87286474318c20b",
+    "bytes": 35270157,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2021_S2_L8_aligned_30m.tif",
+    "sha256": "32e3c0e84a5003f2529834437d4ac7ed9302b647141d76b1733316181fc58bc8",
+    "bytes": 2996020,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2022_S2_10m.tif",
+    "sha256": "7d84ddbd16dd9c3226ba15690234fbd2d58ec973c3c8c4bd0821894867a9d8db",
+    "bytes": 35193219,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2022_S2_L8_aligned_30m.tif",
+    "sha256": "305d231ba5b5b801f0eca3d7ca4ba1cc323f3281b564cce45c014a01171ea4a4",
+    "bytes": 3032936,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2023_S2_10m.tif",
+    "sha256": "9e6daf68e2e5410262fd25eb8a4023846ac2bc11c9145efbc7dde52a5b21f451",
+    "bytes": 35453749,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2023_S2_L8_aligned_30m.tif",
+    "sha256": "4314f1caecbed099b632b0ba7d9b4f80bfecb41a73f23fa08a12599a3b1c1d44",
+    "bytes": 3015803,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2024_S2_10m.tif",
+    "sha256": "14931da8bb3a38c105fc0e9a0c1f8f90b1bd2361649d407d457d95331d27bc58",
+    "bytes": 35536277,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2024_S2_L8_aligned_30m.tif",
+    "sha256": "cded6606ec82b422a791f46600152877fff068a78b88c05c543d6fc068ff211d",
+    "bytes": 3016156,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2025_S2_10m.tif",
+    "sha256": "5e0550525925acd0d0ff6e1182ecfd91c168ae572ffb83cd111474a36f58f383",
+    "bytes": 34952374,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "sha_tin_district",
+    "file": "CCST9083_sha_tin_district_2025_S2_L8_aligned_30m.tif",
+    "sha256": "64c1740cf19011684b2c16c31efa89047d3e618bd9716b5e8db0714d1c717074",
+    "bytes": 2949364,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_WorldCover_2021_10m.tif",
+    "sha256": "b87a0e6f6236bb9269e7f882c35f79f27d18d30394d31b169a04d41b85b31032",
+    "bytes": 1936077,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2019_S2_10m.tif",
+    "sha256": "4d89a2c2f8ef5b2aa909d471b1273a409fbcd3889a1ac3098d26cd79c9245f32",
+    "bytes": 89920757,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2019_S2_L8_aligned_30m.tif",
+    "sha256": "81852432228368b962c89e8f425e723ae60b20a67c2d837ab8862ac67644c1ac",
+    "bytes": 9962846,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2020_S2_10m.tif",
+    "sha256": "02e5cbc57bb6fe4551cf0eb385b340838626e7efcb0c7d429557b71abc54aa35",
+    "bytes": 89861474,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2020_S2_L8_aligned_30m.tif",
+    "sha256": "f506a4eb8d0de832f1c1b56dfe7ea5701d096328f94dca2f07e4250a02328fa8",
+    "bytes": 9676043,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2021_S2_10m.tif",
+    "sha256": "5c29fc14a7bb47bdba290003060691897bb072b7a4c8164bee9fcedc36049621",
+    "bytes": 90316019,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2021_S2_L8_aligned_30m.tif",
+    "sha256": "d9bf904d58dafe885ca38264e1b82329c2bd777beb92612fdbc2926716cbf965",
+    "bytes": 10072415,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2022_S2_10m.tif",
+    "sha256": "39a36d8a2e4f81d1c21b230ebd5399d205b24f95fa30b9adaaace226144fd588",
+    "bytes": 89986140,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2022_S2_L8_aligned_30m.tif",
+    "sha256": "5d34a0823f6af4b6a17f805be3303294ebaeb55b51917c3171b3421861c2e12b",
+    "bytes": 9856786,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2023_S2_10m.tif",
+    "sha256": "a9c5471c20ea8df90f67851cfb5b32b9ca72d0d1577d686e290aacdfdd743dbd",
+    "bytes": 89729309,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2023_S2_L8_aligned_30m.tif",
+    "sha256": "e05ba89393c88dd11aa0a584e9f091f27949c4881edc9b551823f628800d5502",
+    "bytes": 10004551,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2024_S2_10m.tif",
+    "sha256": "babb1e63bb06b662934da0e8a4b2ad7f382e8f8b84d5cac38ad79d180ade881e",
+    "bytes": 89824053,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2024_S2_L8_aligned_30m.tif",
+    "sha256": "45387ac19e1c3ae1ecfbcf9dc7828a60048f470b3aebac31b41b61a126c3a82d",
+    "bytes": 10004889,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2025_S2_10m.tif",
+    "sha256": "2116e6badf8db6b1f064deadb76ed0825147abd40b45b85466608976d2144117",
+    "bytes": 90272604,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  },
+  {
+    "district": "yuen_long_district",
+    "file": "CCST9083_yuen_long_district_2025_S2_L8_aligned_30m.tif",
+    "sha256": "086f01ef12b6f01d900c87051697ab09c66de189597cec04f167aa64ea664418",
+    "bytes": 8953760,
+    "source": "verified_existing_export_with_fresh_district_mask"
+  }
+]

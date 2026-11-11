@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": 76,
+  "failed": 0,
+  "annual_rows": 28,
+  "endpoint_rows": 4,
+  "maximum_absolute_error": 9.75781955236954e-17,
+  "source_manifest_sha256": "ac3c2069e2e904997dd79cfe1e669b9404cbaae30963b844923887a81e337669",
+  "scope": "Official district pixel-centre masks; fixed 2021 WorldCover nonwater land; finite NDVI in [-1,1]; independent seven-year and endpoint-only raster intersections."
+}

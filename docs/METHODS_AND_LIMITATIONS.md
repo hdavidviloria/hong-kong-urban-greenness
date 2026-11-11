@@ -1,3 +1,5 @@
+> Historical three-region documentation. The executed four-district redesign is now in [district_analysis](../district_analysis/README.md), with current verification in [DISTRICT_VERIFICATION.md](DISTRICT_VERIFICATION.md). The material below is preserved as a record of the prior workflow.
+
 # Methods and limitations
 
 ## Inputs and units

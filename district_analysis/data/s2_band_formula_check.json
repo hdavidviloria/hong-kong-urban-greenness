@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "year": "2019",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 5.932498509109152e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2019",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 4.9718060311093604e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2019",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 3.110087321012145e-07,
+      "pixels_checked": 114733
+    },
+    {
+      "year": "2019",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.4035788454289673e-07,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2020",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 6.263083607294107e-08,
+      "pixels_checked": 114738
+    },
+    {
+      "year": "2020",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 4.9879106511774296e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2020",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 3.9108898797213243e-07,
+      "pixels_checked": 114727
+    },
+    {
+      "year": "2020",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.7819042564279926e-07,
+      "pixels_checked": 114677
+    },
+    {
+      "year": "2021",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 6.207104485955739e-08,
+      "pixels_checked": 114734
+    },
+    {
+      "year": "2021",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 4.849245001728453e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2021",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 7.669456376646622e-07,
+      "pixels_checked": 114731
+    },
+    {
+      "year": "2021",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.35398124384767e-07,
+      "pixels_checked": 114621
+    },
+    {
+      "year": "2022",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 6.263083607294107e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2022",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 4.886883442356549e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2022",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 6.900312945479214e-07,
+      "pixels_checked": 114722
+    },
+    {
+      "year": "2022",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.4035788454289673e-07,
+      "pixels_checked": 114734
+    },
+    {
+      "year": "2023",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 5.862676855095117e-08,
+      "pixels_checked": 114710
+    },
+    {
+      "year": "2023",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 5.6912601556187783e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2023",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 1.669826839467703e-06,
+      "pixels_checked": 114730
+    },
+    {
+      "year": "2023",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.7819042564279926e-07,
+      "pixels_checked": 114732
+    },
+    {
+      "year": "2024",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 6.150682030359178e-08,
+      "pixels_checked": 114615
+    },
+    {
+      "year": "2024",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 5.1962361302670956e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2024",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 2.1628389546002325e-06,
+      "pixels_checked": 114735
+    },
+    {
+      "year": "2024",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 3.732250908328183e-07,
+      "pixels_checked": 114587
+    },
+    {
+      "year": "2025",
+      "band": "S2_NDVI",
+      "max_absolute_formula_error": 6.150682030359178e-08,
+      "pixels_checked": 114433
+    },
+    {
+      "year": "2025",
+      "band": "S2_SAVI",
+      "max_absolute_formula_error": 4.634231887123974e-08,
+      "pixels_checked": 114739
+    },
+    {
+      "year": "2025",
+      "band": "S2_EVI",
+      "max_absolute_formula_error": 1.095204523515747e-06,
+      "pixels_checked": 114728
+    },
+    {
+      "year": "2025",
+      "band": "S2_GREEN_RED_RATIO",
+      "max_absolute_formula_error": 4.009927585535422e-07,
+      "pixels_checked": 114626
+    }
+  ]
+}

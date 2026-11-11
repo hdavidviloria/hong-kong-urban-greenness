@@ -1,0 +1,5 @@
+district,year,n_blocks,spearman_built_ndvi,iid_p_value_not_used_for_inference
+central_western_district,2021,46,-0.9845569804781007,6.094175245033971e-35
+sha_tin_district,2021,249,-0.817377455666659,4.318257783850405e-61
+yau_tsim_mong_district,2021,22,-0.9028797289666857,8.978531215968293e-09
+yuen_long_district,2021,486,-0.9232492668384525,3.3143753100436767e-203

@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "annual_rasters_checked": 14,
+  "checks": [
+    {
+      "year": "2019",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2019",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2020",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2020",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2021",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2021",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2022",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2022",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2023",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2023",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2024",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2024",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    },
+    {
+      "year": "2025",
+      "product": "s2_native10",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": null
+    },
+    {
+      "year": "2025",
+      "product": "aligned30",
+      "checksum_match": true,
+      "band_counts_match": true,
+      "common_mask_identical": true
+    }
+  ],
+  "worldcover_classes": [
+    10,
+    30,
+    40,
+    50,
+    60,
+    80
+  ],
+  "worldcover_valid_pixels": 114739,
+  "limitations": "Numerical/local provenance QA only; not independent land-cover ground truth or a manual cloud inspection."
+}

@@ -29,3 +29,11 @@ phase2_analysis/work/
 outputs/nov10_independent_audit/independent_imagery/
 outputs/01_scope/source_hksar_18_district_boundary.json
 outputs/01_scope/approved_or_provisional_areas.geojson
+
+# Local district runs, raw reference material and staging only.
+district_analysis/clean_results/
+district_analysis/pilot_results/
+district_analysis/stage_publication.py
+district_analysis/results/district_boundaries.geojson
+outputs/district_revision_audit/new_reference_images/
+outputs/district_revision_audit/reference_images/

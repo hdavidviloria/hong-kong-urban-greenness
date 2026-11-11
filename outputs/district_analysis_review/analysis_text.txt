@@ -1,0 +1,279 @@
+CCST9083 Four District Results and Analysis
+
+Vegetation indices from 2019 to 2025 for group review
+
+The four-district results show fluctuating spectral greenness, lower NDVI in more densely built blocks, and strong but imperfect agreement between satellite sensors. NDVI has the highest observed grassland-versus-built AUC, while SAVI has the highest balanced accuracy at its training-selected threshold. The paired AUC interval does not establish a difference between those two indices.
+
+Study geography and status
+
+The analysis uses official polygons for Central and Western, Yau Tsim Mong, Sha Tin and Yuen Long. Yau Tsim Mong is the provisional Kowloon choice, pending the group’s final decision. Sham Shui Po has not been analysed. Yuen Long includes Tin Shui Wai; Tin Shui Wai is not a fifth independent district, and the whole district is not assumed to be peri-urban.
+
+These are newly computed district results. Central and Western was clipped from the original Hong Kong Island source rasters, and Yau Tsim Mong imagery was newly acquired. Earlier broad-area results should not be relabelled as district results or compared with this run as though geography were the only methodological change.
+
+Answers to the research questions
+
+Q1 • Greenness over time: the 2025 mean is slightly above 2019 in Central and Western, Yau Tsim Mong and Yuen Long, and almost unchanged in Sha Tin. All four fall below their intervening peak. Seven annual observations do not establish a sustained trend.
+
+Q2 • Built form and greenness: mixed-built blocks have higher NDVI in all 21 defined district-year contrasts. Yau Tsim Mong has no mixed-built comparison group. Central and Western has too few spatial clusters for an interval.
+
+Q3a • Cross-sensor agreement: NDVI correlations are high, but nonzero bias and RMSE show that Sentinel-2 and Landsat 8 are not numerically interchangeable. Correlation measures association, not agreement by itself.
+
+Q3b • Candidate class separation: NDVI and SAVI both separate the provisional grassland and built labels well in the pooled held-out sample. Their small AUC difference is uncertain; no universal best-index claim is justified.
+
+What verification establishes
+
+Independent statistical checks reproduced 1,314 reported quantities. Separate raster checks reproduced all 28 Q1 annual summaries, 1,367 Q2 block records and 9,569 block-year summaries, and all 2,176 Q3b sample records. All 112 cross-sensor rows also pass 784 independent raster-based metric checks. The final clean Python 3.12 rerun reproduced 13 CSV files containing 13,438 rows byte for byte. This verifies computation, not the semantic correctness of the WorldCover labels.
+
+Design version: districts-2026-11-10-v1. All class-performance results remain provisional agreement with a satellite-derived reference, not accuracy against independent ground truth.
+
+
+
+Q1 How spectral greenness changed
+
+The comparable time series uses Sentinel-2 NDVI on native 10 m cells that are valid in all seven years. A fixed ESA WorldCover 2021 land mask excludes water and invalid class values. Each annual composite covers 1 October through 31 December. This is a fixed-footprint spectral analysis, not annual mapping of vegetation area.
+
+Year | C&W | YTM | Sha Tin | Yuen Long
+
+2019 | 0.5465 | 0.1698 | 0.6926 | 0.5432
+
+2020 | 0.5575 | 0.1755 | 0.6863 | 0.5528
+
+2021 | 0.5675 | 0.1861 | 0.7005 | 0.5764
+
+2022 | 0.5717 | 0.1906 | 0.7054 | 0.5814
+
+2023 | 0.5643 | 0.1882 | 0.7033 | 0.5807
+
+2024 | 0.5627 | 0.1962 | 0.7141 | 0.5734
+
+2025 | 0.5529 | 0.1766 | 0.6924 | 0.5519
+
+
+
+District | Common 10 m cells | 2025 minus 2019 | Slope per year | Year correlation r
+
+Central & Western | 125,188 | +0.0065 | +0.00096 | 0.237
+
+Yau Tsim Mong | 70,126 | +0.0068 | +0.00229 | 0.521
+
+Sha Tin | 681,766 | -0.0003 | +0.00206 | 0.470
+
+Yuen Long | 1,371,719 | +0.0086 | +0.00255 | 0.348
+
+
+
+NDVI, change and correlation are dimensionless; slope is NDVI units per year. Each slope and correlation uses n = 7 annual district means, not the number of raster cells. r is Pearson correlation between year and the common-footprint mean. Sources: q1_annual.csv and the supplementary descriptive-summary script.
+
+Interpretation
+
+Central and Western and Yuen Long peak in 2022; Yau Tsim Mong and Sha Tin peak in 2024. The endpoint changes are small relative to the intervening movements. Sha Tin illustrates why endpoint change and fitted slope are different summaries: its 2025 mean is slightly below 2019, despite a positive fitted slope across the full seven-year sequence.
+
+The slope and year correlation describe this short series only. There are no trend p-values or confidence intervals here: years may be temporally dependent, and residual atmospheric effects, acquisition timing, moisture and compositing can affect index values. Large pixel counts do not create seven years’ worth of independent temporal replication.
+
+Endpoint-only common-valid changes are nearly identical: +0.00649, +0.00679, −0.00028 and +0.00864 in the same district order.
+
+
+
+Q2 Built fraction and greenness
+
+The unit is a 500 m block, not an individual pixel. Dense-built blocks have a 2021 built fraction of at least 0.60; mixed-built blocks have a fraction from 0.10 to 0.30 inclusive. Fractions use valid WorldCover cells inside the district. Eligible blocks contain at least 1,250 valid class cells, no more than 10% water, and at least 70% valid NDVI coverage of their fixed land cells in that year. Group means weight eligible blocks equally.
+
+District | Dense / mixed blocks | 2 km clusters | 2025 mixed minus dense | 95% cluster interval
+
+Central & Western | 10 / 12 | 3 | 0.5513 | Too few clusters
+
+Yau Tsim Mong | 21 / 0 | 4 | Undefined | Undefined
+
+Sha Tin | 23 / 25 | 13 | 0.3654 | 0.3432 to 0.3905
+
+Yuen Long | 108 / 66 | 35 | 0.3139 | 0.2899 to 0.3365
+
+
+
+Mixed-built mean NDVI exceeds dense-built mean NDVI in all 21 defined comparisons across 2019–2025. The 2025 group means are 0.6908 versus 0.1395 in Central and Western, 0.6711 versus 0.3058 in Sha Tin, and 0.5864 versus 0.2725 in Yuen Long. Yau Tsim Mong’s dense-built mean is 0.1671, but its missing mixed group makes the contrast undefined, not zero.
+
+Intervals resample 2 km clusters jointly across both groups, retaining all selected blocks in each sampled cluster and recalculating the block-weighted difference. There are 2,000 percentile-bootstrap replicates with seed 9083. At least five blocks per group and five clusters are required. Central and Western has only three clusters, so it receives a descriptive difference without an interval.
+
+Continuous association in 2021
+
+District | Eligible blocks | Spearman correlation
+
+Central & Western | 46 | -0.985
+
+Yau Tsim Mong | 22 | -0.903
+
+Sha Tin | 249 | -0.817
+
+Yuen Long | 486 | -0.923
+
+
+
+These rank correlations use the full eligible built-fraction range, not only the two selected groups. They show a strong inverse spatial association between built fraction and NDVI. Pixel dependence and spatial clustering make ordinary independent-observation p-values inappropriate; none are used for inference.
+
+Sensitivity and limits
+
+Nine 2021 definitions combine dense cutoffs of 0.50, 0.60 or 0.70 with mixed ranges of 0.05–0.25, 0.10–0.30 or 0.15–0.35. Every admissible contrast stays positive: Central and Western ranges 0.4504–0.5972, Sha Tin 0.3073–0.4399, and Yuen Long 0.2651–0.3976. Yau Tsim Mong lacks sufficient groups under all nine definitions. The result is an association with a fixed 2021 reference, not evidence that construction caused subsequent vegetation loss.
+
+
+
+Q3a Agreement between satellite sensors
+
+Sentinel-2 and Landsat 8 are compared on the same anchored 30 m grid in EPSG:32650. Sentinel-2 index values are averaged from 10 m; Landsat index values are bilinearly resampled. The analysis uses official district pixel centres, nearest-neighbour WorldCover 2021 nonwater labels, and a common finite mask across all four indices from both sensors. This land-only mask differs from the earlier broad-area analysis.
+
+District | NDVI r | SAVI r | EVI r | Green/red r
+
+Central & Western | 0.956–0.974 | 0.873–0.898 | 0.803–0.847 | 0.879–0.932
+
+Yau Tsim Mong | 0.866–0.928 | 0.874–0.929 | 0.870–0.924 | 0.703–0.815
+
+Sha Tin | 0.942–0.972 | 0.780–0.864 | 0.676–0.799 | 0.876–0.928
+
+Yuen Long | 0.933–0.959 | 0.859–0.913 | 0.799–0.869 | 0.906–0.939
+
+
+
+Ranges are the minimum and maximum of seven annual spatial Pearson correlations, not confidence intervals or a pooled correlation. Each year contributes one correlation per district and index; source: q3a_sensor_metrics.csv, 112 rows.
+
+NDVI error and number of matched cells
+
+District | Matched 30 m cells per year | Bias S2 minus L8 | RMSE
+
+Central & Western | 12,787–13,900 | -0.0312 to -0.0148 | 0.0835–0.1052
+
+Yau Tsim Mong | 7,783–7,804 | -0.0326 to -0.0079 | 0.0759–0.1002
+
+Sha Tin | 74,310–75,643 | -0.0085 to +0.0157 | 0.0629–0.0872
+
+Yuen Long | 150,728–152,245 | -0.0205 to -0.000004 | 0.0792–0.0976
+
+
+
+The bias and RMSE ranges also span the seven annual results, in dimensionless NDVI units. Central and Western and Yau Tsim Mong have negative NDVI bias in every year. Sha Tin’s bias changes sign. Yuen Long’s NDVI bias is negative or very close to zero. Strong correlation therefore coexists with systematic differences in level.
+
+NDVI has high spatial correlations in each district, ranging overall from 0.866 to 0.974. The other indices vary by district: for example, EVI correlations in Sha Tin range 0.676–0.799, whereas Yau Tsim Mong’s EVI range is 0.870–0.924. No single correlation ranking should be generalized to every district-year or to classification performance.
+
+What this comparison can establish
+
+Correlation measures whether the two sensors vary together across locations. Mean bias, RMSE and MAE measure different aspects of disagreement and should be reported alongside it. Their raw magnitudes should not be used to rank indices on different numerical scales. The full output includes all three error metrics for all four indices.
+
+Resampling does not recover information absent from a sensor, and the seasonal composites need not represent identical acquisition dates. Neither sensor is treated as ground truth. Spatially adjacent cells are correlated, and repeated years reuse locations, so matched-cell counts are not independent sample sizes. A high r is not proof that sensor values or thresholds can be substituted without calibration.
+
+
+
+Q3b Separation of candidate land classes
+
+The primary task distinguishes WorldCover grassland (class 30) from built-up land (class 50), using 2021 Sentinel-2 indices. A secondary task adds tree cover (class 10) to the positive class. These are candidate satellite-derived labels, not independently validated grass or built observations. Homogeneous 3 × 3 WorldCover neighbourhoods reduce edge mixing but cannot establish label correctness.
+
+The new sample contains 2,176 unique sites, with at most one site per class per global 500 m block, selected by a fixed coordinate hash. Global 2 km blocks are assigned wholly to train or test with seed 9083, independent of district names. Primary training uses 773 sites; testing uses 343 sites, including 129 grassland and 214 built sites across 27 test clusters.
+
+Index | Test AUC | 95% cluster interval | Training threshold | Test balanced accuracy
+
+NDVI | 0.9255 | 0.8869 to 0.9573 | 0.4195 | 0.8331
+
+SAVI | 0.9185 | 0.8748 to 0.9537 | 0.2455 | 0.8487
+
+EVI | 0.9015 | 0.8516 to 0.9405 | 0.2569 | 0.8199
+
+Green/red ratio | 0.7384 | 0.6616 to 0.8075 | 1.0413 | 0.7338
+
+
+
+AUC summarizes score ranking across thresholds. Balanced accuracy averages sensitivity and specificity at one chosen threshold. Thresholds maximize balanced accuracy on training data only, selecting an actual tested maximizing candidate when tied. NDVI has the highest observed AUC (0.9255); SAVI has the highest observed held-out balanced accuracy (0.8487). These are different questions, not inconsistent results.
+
+Paired differences in test AUC
+
+Comparison | AUC difference | 95% paired interval
+
+SAVI minus NDVI | -0.0069 | -0.0168 to 0.0006
+
+EVI minus NDVI | -0.0240 | -0.0394 to -0.0121
+
+EVI minus SAVI | -0.0171 | -0.0278 to -0.0097
+
+Green/red ratio minus NDVI | -0.1871 | -0.2506 to -0.1287
+
+
+
+All indices share the same test sites and the same 2,000 resampled 2 km cluster draws. Differences are calculated within each draw before taking percentile limits. SAVI minus NDVI is −0.00692, with a 95% interval from −0.01682 to +0.00064. This interval includes zero, so the observed AUC ordering does not establish a difference between them. EVI and the green/red ratio show lower AUC than NDVI in this exploratory sample.
+
+Intervals are exploratory, conditional on the retained training set, label source and fixed split. They do not include model-development, reference-label or between-split uncertainty. Multiple comparisons are unadjusted; overlapping separate confidence intervals are not the basis for the paired conclusion.
+
+
+
+Q3b Sensitivity and transportability
+
+Distance from retained training sites
+
+Different 2 km split groups are not a 2 km separation buffer: sites across a group edge can be close. The minimum train-to-test distance is 14.14 m in the combined class sample. Sensitivity subsets retain test sites at least the stated distance from retained training sites in the same scenario. This is distance to sampled sites, not to training-area boundaries or all potential training pixels. Original training thresholds remain fixed.
+
+Buffer m | Test n grass/built | Clusters | NDVI AUC | SAVI AUC | EVI AUC | Ratio AUC
+
+0 | 343 (129/214) | 27 | 0.9255 | 0.9185 | 0.9015 | 0.7384
+
+100 | 335 (123/212) | 27 | 0.9219 | 0.9151 | 0.8973 | 0.7259
+
+500 | 211 (79/132) | 26 | 0.9376 | 0.9315 | 0.9110 | 0.7003
+
+1000 | 56 (24/32) | 20 | 0.9453 | 0.9505 | 0.9219 | 0.7500
+
+
+
+At 100 m the NDVI and SAVI AUCs decline slightly; at 500 m both rise. At 1,000 m only 56 test sites remain, and SAVI’s AUC is slightly higher than NDVI’s. Because the retained sites and class composition change, higher AUC after buffering is not evidence of improved performance. No paired uncertainty interval is reported for these restricted subsets.
+
+Adding trees to the positive class
+
+Index | Test AUC | 95% cluster interval | Test balanced accuracy
+
+NDVI | 0.9708 | 0.9560 to 0.9829 | 0.9212
+
+SAVI | 0.9595 | 0.9419 to 0.9744 | 0.9074
+
+EVI | 0.9498 | 0.9298 to 0.9672 | 0.8842
+
+Green/red ratio | 0.8999 | 0.8707 to 0.9263 | 0.8682
+
+
+
+This different task uses 1,503 training and 673 test sites: 459 tree-or-grass and 214 built, across 30 test clusters. NDVI has the highest observed AUC. SAVI minus NDVI is −0.01134 (95% paired interval −0.01785 to −0.00535). These results cannot be substituted for grassland-specific performance. At a 1,000 m buffer, only 88 test sites remain.
+
+District composition and EVI checks
+
+Yuen Long supplies 234 of the 343 primary test sites (68.2%). Central and Western has only two held-out grassland sites among 23 test sites; Yau Tsim Mong has two among 18. Their perfect small-subset AUCs are not convincing evidence of district-specific reliability. Sha Tin has 68 primary test sites, including 21 grassland sites. Pooled performance can reflect district and class composition and does not establish transportability to each district.
+
+Restricting EVI to the inclusive −1 to +1 range and retraining its threshold on restricted training data gives primary AUC 0.9007 on 342 test sites, versus 0.9015 on 343 originally. The tree-or-grass AUC is 0.9497 on 672 sites. This check has little numerical impact, but its retraining policy differs from the fixed-threshold buffer checks.
+
+
+
+How to report and reproduce the findings
+
+Recommended conclusions
+
+Report descriptive greenness variation, the inverse built-fraction association, and strong but imperfect cross-sensor agreement. NDVI and SAVI remain plausible grassland-separation candidates without an established paired AUC difference. Do not claim causality, annual vegetation loss, independent label accuracy, guaranteed 2 km separation or universal index superiority. Yau Tsim Mong’s missing Q2 comparison is not zero, and its two grassland test cases cannot establish reliability.
+
+Remaining decisions and validation
+
+Confirm Yau Tsim Mong or acquire and rerun Sham Shui Po. If a within-district Kowloon contrast is essential, reconsider Q2’s design rather than changing thresholds to manufacture a comparison. A sufficiently large independent reference set with explicit ambiguous cases is needed for semantic accuracy claims. Evaluate new labels without retuning the reported test thresholds.
+
+Reference imagery spot check
+
+All 16 selected held-out cases have usable independent Esri/Maxar imagery dated 20 February, 22 July, 11 October or 5 December 2021, with 0.46–0.50 m source resolution and stated 5 m positional accuracy. Some mapped built-up footprints include canopy or shadow. Grassland cases include dry, rough or managed green surfaces that cannot confidently be identified as natural grassland. Dates do not all match the composite season. This diagnostic spot-check is not a corrected reference set or an accuracy estimate.
+
+Verification and reproducibility
+
+The independent statistics checker imports no implementation functions. All 1,314 checks pass across Q2 contrasts and correlations, Q3b AUCs and train-only thresholds, held-out balanced accuracy, paired intervals and sensitivities. Independent methods include Mann–Whitney AUC and full Euclidean distance calculations.
+
+Native-raster verification reproduces counts, coordinates, indices, labels and neighbourhood purity under official geometries. All 112 Q3a rows pass 784 separate aligned-raster checks. The isolated Python 3.12.5 environment passes nine unit tests and dependency checks. Its final rerun reproduces all 13 result CSVs and 13,438 rows byte for byte. This does not resolve reference-label uncertainty.
+
+Source files for the group
+
+Paths are relative to the project root. CSVs retain full precision; report tables are rounded.
+
+Design and execution: district_analysis/design.json; district_analysis/run_analysis.py; requirements.txt and requirements-lock.txt in the same directory.
+
+Primary outputs: district_analysis/results/q1_annual.csv and q1_endpoints.csv; q2_contrasts.csv, q2_continuous_2021.csv and q2_threshold_sensitivity.csv; q3a_sensor_metrics.csv; q3b_metrics.csv, q3b_paired_auc.csv and q3b_sensitivity.csv.
+
+Inputs and acquisition: district_analysis/results/input_manifest.json and district_boundaries.geojson; district_analysis/data/acquisition_manifest.json. 
+
+Independent checks: outputs/district_revision_audit/stats_checks/STATISTICS_AUDIT.md and check_statistics.py; outputs/district_revision_audit/final_raster_checks.json and q3a_raster_summary.json.
+
+Report summaries: outputs/district_analysis_review/summarize_results.py generates the temporal CSV, annual sensor-range CSV and report_summary.json using district_analysis/.venv/bin/python.

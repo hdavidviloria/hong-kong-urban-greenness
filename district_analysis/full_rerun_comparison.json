@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "comparison": "Original full run vs fresh isolated Python3.12 pinned environment full run",
+  "csv_checks": [
+    {
+      "file": "coverage.csv",
+      "rows": 28,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q1_annual.csv",
+      "rows": 28,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 3.3306690738754696e-16
+    },
+    {
+      "file": "q1_endpoints.csv",
+      "rows": 4,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q2_block_audit.csv",
+      "rows": 1367,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q2_block_years.csv",
+      "rows": 9569,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q2_continuous_2021.csv",
+      "rows": 4,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q2_contrasts.csv",
+      "rows": 28,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q2_threshold_sensitivity.csv",
+      "rows": 36,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q3a_sensor_metrics.csv",
+      "rows": 112,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 7.438494264988549e-15
+    },
+    {
+      "file": "q3b_metrics.csv",
+      "rows": 8,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q3b_paired_auc.csv",
+      "rows": 12,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q3b_samples.csv",
+      "rows": 2176,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    },
+    {
+      "file": "q3b_sensitivity.csv",
+      "rows": 66,
+      "status": "PASS",
+      "max_absolute_numeric_difference": 0
+    }
+  ]
+}

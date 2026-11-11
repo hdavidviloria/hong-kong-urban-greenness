@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "negative_integration_case": "Sham Shui Po config with only Yau Tsim Mong acquisition data",
+  "expected_outcome": "Fail before using or relabeling the incorrect input district",
+  "observed_exit_code": 1,
+  "observed_error": "Acquired district differs from the requested district; acquire the new district rather than relabeling",
+  "original_inputs_changed": false
+}

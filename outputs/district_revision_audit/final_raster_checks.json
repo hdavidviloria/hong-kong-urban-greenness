@@ -1,0 +1,81 @@
+{
+  "output_directory": "PROJECT_ROOT/district_analysis/results",
+  "districts": {
+    "central_western_district": {
+      "boundary_matches_official_geometry": true,
+      "n_audit_blocks": 106,
+      "native_grid_mismatches": [],
+      "native_band_name_mismatches": [],
+      "q2_block_count_mismatches": [],
+      "q2_mean_count_mismatches": [],
+      "annual_mean_mismatches": [],
+      "q3b_mismatches": [],
+      "q3b_formula_max_abs_errors": {
+        "NDVI": 6.295887633456232e-08,
+        "SAVI": 5.41998779191033e-08,
+        "EVI": 3.5627477066313418e-06,
+        "GREEN_RED_RATIO": 4.16771098077362e-07
+      },
+      "n_q3b_samples": 132
+    },
+    "yau_tsim_mong_district": {
+      "boundary_matches_official_geometry": true,
+      "n_audit_blocks": 65,
+      "native_grid_mismatches": [],
+      "native_band_name_mismatches": [],
+      "q2_block_count_mismatches": [],
+      "q2_mean_count_mismatches": [],
+      "annual_mean_mismatches": [],
+      "q3b_mismatches": [],
+      "q3b_formula_max_abs_errors": {
+        "NDVI": 6.207104485955739e-08,
+        "SAVI": 4.849245001728453e-08,
+        "EVI": 7.669456376646622e-07,
+        "GREEN_RED_RATIO": 3.35398124384767e-07
+      },
+      "n_q3b_samples": 87
+    },
+    "sha_tin_district": {
+      "boundary_matches_official_geometry": true,
+      "n_audit_blocks": 347,
+      "native_grid_mismatches": [],
+      "native_band_name_mismatches": [],
+      "q2_block_count_mismatches": [],
+      "q2_mean_count_mismatches": [],
+      "annual_mean_mismatches": [],
+      "q3b_mismatches": [],
+      "q3b_formula_max_abs_errors": {
+        "NDVI": 6.477452507702708e-08,
+        "SAVI": 5.593744123108535e-08,
+        "EVI": 7.594105675412521e-07,
+        "GREEN_RED_RATIO": 4.1062406985759026e-07
+      },
+      "n_q3b_samples": 577
+    },
+    "yuen_long_district": {
+      "boundary_matches_official_geometry": true,
+      "n_audit_blocks": 849,
+      "native_grid_mismatches": [],
+      "native_band_name_mismatches": [],
+      "q2_block_count_mismatches": [],
+      "q2_mean_count_mismatches": [],
+      "annual_mean_mismatches": [],
+      "q3b_mismatches": [],
+      "q3b_formula_max_abs_errors": {
+        "NDVI": 6.534055596585375e-08,
+        "SAVI": 5.525322468655225e-08,
+        "EVI": 3.746287229766665e-06,
+        "GREEN_RED_RATIO": 3.554422796092638e-07
+      },
+      "n_q3b_samples": 1380
+    }
+  },
+  "manifest_mismatches": [],
+  "pipeline_code_sha_matches": true,
+  "boundary_source_sha_matches": true,
+  "design_matches_run_manifest": true,
+  "status": "PASS",
+  "failure_count": 0,
+  "pipeline_code_sha256": "1b48fcfe62dcb7b3897a629321a79b873113e5785f130deeddbb0acf48ce8480",
+  "source_manifest_sha256": "ac3c2069e2e904997dd79cfe1e669b9404cbaae30963b844923887a81e337669"
+}

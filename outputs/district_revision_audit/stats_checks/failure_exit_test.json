@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "test": "Intentional false check in isolated temporary outputs",
+  "observed_exit_code": 1,
+  "canonical_inputs_modified": false,
+  "interpretation": "The checker correctly fails CI when a check fails; not a study-result failure."
+}

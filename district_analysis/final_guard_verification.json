@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "purpose": "Final acquisition/config guards do not alter current results",
+  "csv_files": [
+    {
+      "file": "coverage.csv",
+      "sha256": "bb828b5c41cb5c54b9edb79d9c686720c8a92bbe0a5e244fdf59d248b91afb53",
+      "byte_identical": true
+    },
+    {
+      "file": "q1_annual.csv",
+      "sha256": "c09390b6d8197551a7437d605f94edf8a2e7eaaa3fe7778dcbe41302f550f229",
+      "byte_identical": true
+    },
+    {
+      "file": "q1_endpoints.csv",
+      "sha256": "471d21b8e4806a47496e20149162193b514ccefe44845681a7517c49f5b252c9",
+      "byte_identical": true
+    },
+    {
+      "file": "q2_block_audit.csv",
+      "sha256": "497b802e1182403967f9c52b21864f63708ce62a6d1bffa96974c464eed1a21b",
+      "byte_identical": true
+    },
+    {
+      "file": "q2_block_years.csv",
+      "sha256": "fb60f8f82fe7f83736f54669379a246c8bc894227fad43effbe60fe1aff0abfa",
+      "byte_identical": true
+    },
+    {
+      "file": "q2_continuous_2021.csv",
+      "sha256": "dcfb4526c418cf151a60db1b53457a3231cfddd1b58268012740703cf52b0987",
+      "byte_identical": true
+    },
+    {
+      "file": "q2_contrasts.csv",
+      "sha256": "454df77bf5bad5619744a2ac66a57258111f5c824387d7c429a47eb82796e4e5",
+      "byte_identical": true
+    },
+    {
+      "file": "q2_threshold_sensitivity.csv",
+      "sha256": "a48e2ebc27e60dcf5b7b75bb2e632fa8e96ec4f860ff1503cba3d263a8e2dfee",
+      "byte_identical": true
+    },
+    {
+      "file": "q3a_sensor_metrics.csv",
+      "sha256": "378acfc817f3aab9015c45d728ac30af8aa0655ecc8ac096f906e8c8ed934499",
+      "byte_identical": true
+    },
+    {
+      "file": "q3b_metrics.csv",
+      "sha256": "be67a5501e78ef6f411648d94f543f15faca98d89bd3d9ac707c87b037ddbf4c",
+      "byte_identical": true
+    },
+    {
+      "file": "q3b_paired_auc.csv",
+      "sha256": "e3cc38fbd382f147be03980ecf4fdbddbfe23a948dc3ec25c6afa83a084af762",
+      "byte_identical": true
+    },
+    {
+      "file": "q3b_samples.csv",
+      "sha256": "f0e6786a16c73ff508da8e87c03b1762e5cb14e2c918377c62e8f112a4b3e346",
+      "byte_identical": true
+    },
+    {
+      "file": "q3b_sensitivity.csv",
+      "sha256": "e55056a7475239945fc999ccf6f044f8060917eeac81399ac7d311d557e6cb58",
+      "byte_identical": true
+    }
+  ],
+  "final_code_sha256": "1b48fcfe62dcb7b3897a629321a79b873113e5785f130deeddbb0acf48ce8480"
+}

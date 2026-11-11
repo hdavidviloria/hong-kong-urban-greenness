@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "aligned_rasters": 28,
+  "metric_rows": 112,
+  "checks": 784,
+  "failed": 0,
+  "max_abs_error": 2.4424906541753444e-15,
+  "mask_method": "Direct nearest WorldCover cell from 30 m pixel centre; independently rasterized official boundary; nonwater and all eight finite bands"
+}

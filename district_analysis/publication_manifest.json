@@ -1,0 +1,355 @@
+{
+  "revision": "districts-2026-11-10-v1",
+  "files": [
+    {
+      "path": ".github/workflows/district-checks.yml",
+      "bytes": 779,
+      "sha256": "c42130cec650d3a6ab260f4ccb689823e55b538a21600e9fdc6586d474dd737f"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 920,
+      "sha256": "7683ae10d9fc72297fef80e100128053bfc8a6d030b60a4bde011a1e1960ea16"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3170,
+      "sha256": "fc543a6bcb1e062df536ee6b7a58894c47cfeb09122efcce10f6d9802d4a6502"
+    },
+    {
+      "path": "district_analysis/README.md",
+      "bytes": 10594,
+      "sha256": "4d6d6c16ed1836dae30986cf4861c12e02773dcf31d2250a586df20580c48638"
+    },
+    {
+      "path": "district_analysis/acquire_yau_tsim_mong.py",
+      "bytes": 9561,
+      "sha256": "1a46cd56e252cdba7dbff18de3f909ee2a4a859a7e9d5a230c5b850d18aeac27"
+    },
+    {
+      "path": "district_analysis/clean_environment_verification.json",
+      "bytes": 2648,
+      "sha256": "3fac0ae8fcebb50d8e20830935d68c77bd40dc5ade4432166ed2ecb8d1ed4250"
+    },
+    {
+      "path": "district_analysis/config_guard_checks.json",
+      "bytes": 393,
+      "sha256": "5411c09dfae2c7e72c35a8c33184ad1b7605349af9ce10fe16c12c6d18467713"
+    },
+    {
+      "path": "district_analysis/data/README_ACQUISITION.md",
+      "bytes": 2656,
+      "sha256": "809b859640e14299d0c9b5fd429a6893497bd1eb1bc8e99716f5da6c2c578025"
+    },
+    {
+      "path": "district_analysis/data/acquisition_manifest.json",
+      "bytes": 56651,
+      "sha256": "ad9c2ca11a56c60a5be47fd233d99eb4d1a589a1cf36bd64d6fa4c8957c7683c"
+    },
+    {
+      "path": "district_analysis/data/download_integrity_check.json",
+      "bytes": 2624,
+      "sha256": "935231db7992063d6248fbafd2e35cb1d5b7d7d9db4a749e63d6bafe30ab4ae8"
+    },
+    {
+      "path": "district_analysis/data/s2_band_formula_check.json",
+      "bytes": 4320,
+      "sha256": "8654a2633e777b77e3ece5b9e23a6b9b1a43ec4f8643cfd44c9bc280e0183657"
+    },
+    {
+      "path": "district_analysis/design.json",
+      "bytes": 1617,
+      "sha256": "f04789606f2484109b05546fd0595c259542fe6abb16ea4dca3285ab734b6660"
+    },
+    {
+      "path": "district_analysis/final_guard_verification.json",
+      "bytes": 2315,
+      "sha256": "fb6a25fcc3a1230640837730b94e2994a88cf5df3c2b383f6da0a8d3df6ecc5a"
+    },
+    {
+      "path": "district_analysis/full_rerun_comparison.json",
+      "bytes": 1923,
+      "sha256": "cb7af894be810339927344d7f71ca7324e68a0a5833676334007fd24f5219ead"
+    },
+    {
+      "path": "district_analysis/make_figures.py",
+      "bytes": 5982,
+      "sha256": "675efd9cf64378845e51c92878d9bbf0f6d2b591396a1fceb74e02e81346e53e"
+    },
+    {
+      "path": "district_analysis/requirements-lock.txt",
+      "bytes": 961,
+      "sha256": "7efae5eb166227174afb9570c12472e428d1309fdaa0962d568916563d327fab"
+    },
+    {
+      "path": "district_analysis/requirements.txt",
+      "bytes": 163,
+      "sha256": "ec47163cd10d5bff75db75de131b4eee62b8be415429b9a02bbc349191f06278"
+    },
+    {
+      "path": "district_analysis/results/coverage.csv",
+      "bytes": 1991,
+      "sha256": "bb828b5c41cb5c54b9edb79d9c686720c8a92bbe0a5e244fdf59d248b91afb53"
+    },
+    {
+      "path": "district_analysis/results/figures/district_ndvi_2021.png",
+      "bytes": 1154189,
+      "sha256": "274f21069456efbe6b8aabd70f5f2d40fbe79d2fd1bfca9551cca6172dd202d4"
+    },
+    {
+      "path": "district_analysis/results/figures/q1_district_trends.png",
+      "bytes": 105944,
+      "sha256": "5d934d33b23c3a5cd2eac24c695009ca1eaf8c7caa81568ae3d9bc95f992b05b"
+    },
+    {
+      "path": "district_analysis/results/figures/q2_district_comparison.png",
+      "bytes": 88418,
+      "sha256": "1ca3b4d1863ae2815110ca8fd2bbee4c15d9f074087c801b642d099d1ff2e52f"
+    },
+    {
+      "path": "district_analysis/results/figures/q3b_candidate_auc.png",
+      "bytes": 69217,
+      "sha256": "8b3c720a26416f4c23604db0548d5d196a7fbbdf25ccb3a2a068495baca23c90"
+    },
+    {
+      "path": "district_analysis/results/input_manifest.json",
+      "bytes": 16575,
+      "sha256": "bf8d8561ee8ec36913f601fa3520363035a7f8b570946552accaf4cd9028df32"
+    },
+    {
+      "path": "district_analysis/results/q1_annual.csv",
+      "bytes": 3397,
+      "sha256": "c09390b6d8197551a7437d605f94edf8a2e7eaaa3fe7778dcbe41302f550f229"
+    },
+    {
+      "path": "district_analysis/results/q1_endpoints.csv",
+      "bytes": 721,
+      "sha256": "471d21b8e4806a47496e20149162193b514ccefe44845681a7517c49f5b252c9"
+    },
+    {
+      "path": "district_analysis/results/q2_block_audit.csv",
+      "bytes": 132771,
+      "sha256": "497b802e1182403967f9c52b21864f63708ce62a6d1bffa96974c464eed1a21b"
+    },
+    {
+      "path": "district_analysis/results/q2_block_years.csv",
+      "bytes": 889755,
+      "sha256": "fb60f8f82fe7f83736f54669379a246c8bc894227fad43effbe60fe1aff0abfa"
+    },
+    {
+      "path": "district_analysis/results/q2_continuous_2021.csv",
+      "bytes": 365,
+      "sha256": "dcfb4526c418cf151a60db1b53457a3231cfddd1b58268012740703cf52b0987"
+    },
+    {
+      "path": "district_analysis/results/q2_contrasts.csv",
+      "bytes": 3923,
+      "sha256": "454df77bf5bad5619744a2ac66a57258111f5c824387d7c429a47eb82796e4e5"
+    },
+    {
+      "path": "district_analysis/results/q2_threshold_sensitivity.csv",
+      "bytes": 5505,
+      "sha256": "a48e2ebc27e60dcf5b7b75bb2e632fa8e96ec4f860ff1503cba3d263a8e2dfee"
+    },
+    {
+      "path": "district_analysis/results/q3a_sensor_metrics.csv",
+      "bytes": 17747,
+      "sha256": "378acfc817f3aab9015c45d728ac30af8aa0655ecc8ac096f906e8c8ed934499"
+    },
+    {
+      "path": "district_analysis/results/q3b_metrics.csv",
+      "bytes": 1809,
+      "sha256": "be67a5501e78ef6f411648d94f543f15faca98d89bd3d9ac707c87b037ddbf4c"
+    },
+    {
+      "path": "district_analysis/results/q3b_paired_auc.csv",
+      "bytes": 1332,
+      "sha256": "e3cc38fbd382f147be03980ecf4fdbddbfe23a948dc3ec25c6afa83a084af762"
+    },
+    {
+      "path": "district_analysis/results/q3b_samples.csv",
+      "bytes": 594492,
+      "sha256": "f0e6786a16c73ff508da8e87c03b1762e5cb14e2c918377c62e8f112a4b3e346"
+    },
+    {
+      "path": "district_analysis/results/q3b_sensitivity.csv",
+      "bytes": 10828,
+      "sha256": "e55056a7475239945fc999ccf6f044f8060917eeac81399ac7d311d557e6cb58"
+    },
+    {
+      "path": "district_analysis/results/run_manifest.json",
+      "bytes": 2935,
+      "sha256": "ac3c2069e2e904997dd79cfe1e669b9404cbaae30963b844923887a81e337669"
+    },
+    {
+      "path": "district_analysis/run_analysis.py",
+      "bytes": 33760,
+      "sha256": "1b48fcfe62dcb7b3897a629321a79b873113e5785f130deeddbb0acf48ce8480"
+    },
+    {
+      "path": "district_analysis/tests/test_methods.py",
+      "bytes": 3664,
+      "sha256": "b19ccddee2aececeaffba02751fd2620bc64789981ed6cc8e3814c7ca0c59ab6"
+    },
+    {
+      "path": "district_analysis/verify_clean_environment.py",
+      "bytes": 2805,
+      "sha256": "61cb5a4e27972b22182d76c72e5e703c4c5a045bbe1f3b4998ce26f80eb4834c"
+    },
+    {
+      "path": "district_analysis/verify_yau_tsim_mong_downloads.py",
+      "bytes": 3028,
+      "sha256": "ee3e8320a4c877cd18efc2a0e2aa6fd53d344132bffbc55e583a399cfa2a12a8"
+    },
+    {
+      "path": "docs/CODE_GUIDE.md",
+      "bytes": 5273,
+      "sha256": "dcf0403f3922e68848f819909c26bdee433d4fc2a395cbebbeca5fd9db4e659a"
+    },
+    {
+      "path": "docs/DISTRICT_VERIFICATION.md",
+      "bytes": 4177,
+      "sha256": "6cc467e5b651720ca3cd76a5def7cd7ef396e10bb534cb97dac24db06810ea8d"
+    },
+    {
+      "path": "docs/METHODS_AND_LIMITATIONS.md",
+      "bytes": 4625,
+      "sha256": "1db4c54a6ae2a8d76326fcbb330d1478733ad6f0ee289224c5af720f09d5a737"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "bytes": 10210,
+      "sha256": "7f3d7a30168e823b299f89011b7edf6863286e11e088aaf3fe8c69e100d84597"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 4865,
+      "sha256": "04dc5f4887a89a8ec66fb5274e2e35cdf780b4e23870567e47ba4ada82686021"
+    },
+    {
+      "path": "outputs/district_analysis_review/analysis_text.txt",
+      "bytes": 19080,
+      "sha256": "b1127ad21326c15b20e188ada013e9e48024f9bbb769fc3d648f310a8669c13d"
+    },
+    {
+      "path": "outputs/district_analysis_review/q1_temporal_descriptive.csv",
+      "bytes": 833,
+      "sha256": "69863b5892dc4603bf19ab35767f55d94e8c043a70a55dbfdcc1de5bf08a7ba1"
+    },
+    {
+      "path": "outputs/district_analysis_review/q3a_annual_metric_ranges.csv",
+      "bytes": 3235,
+      "sha256": "351bb9b22f0f80b7e45c1e9cdf92dc9116f9971fde17f46af010d8ace34fd3d1"
+    },
+    {
+      "path": "outputs/district_analysis_review/report_summary.json",
+      "bytes": 10425,
+      "sha256": "a446830201d9cdcccf6e7df5f2d41f4281c2e14da9ee536764d5067a54d43b2c"
+    },
+    {
+      "path": "outputs/district_analysis_review/summarize_results.py",
+      "bytes": 2387,
+      "sha256": "66515d22778eead950e5249a2d216a4c658c6b562f75c69d7e4c6724c572473e"
+    },
+    {
+      "path": "outputs/district_revision_audit/FINAL_AUDIT.md",
+      "bytes": 11120,
+      "sha256": "3b02deb40008ebb1641f7f32720aea8955abe1537791d04f53d67f12e7c72015"
+    },
+    {
+      "path": "outputs/district_revision_audit/final_integrity_check.json",
+      "bytes": 4177,
+      "sha256": "6598c4845d083e18b5b4e752b15a3c4f8bda8c810764c3e04095cdfe3c3b028a"
+    },
+    {
+      "path": "outputs/district_revision_audit/final_raster_checks.json",
+      "bytes": 2753,
+      "sha256": "2a347732ead5211241e827e499aeb82af8bf676ac03c76a68c84780363e7e007"
+    },
+    {
+      "path": "outputs/district_revision_audit/new_reference_case_observations.csv",
+      "bytes": 4241,
+      "sha256": "8d5d46b741eb913aefbc168d8a28c29404d6b10ad0baf020e95fadb3956e8926"
+    },
+    {
+      "path": "outputs/district_revision_audit/new_reference_review_summary.json",
+      "bytes": 1435,
+      "sha256": "3a6e0b40fbe62695c16d49421b915e674d261ee1c3c8cc688f61d6ab87f8a7ee"
+    },
+    {
+      "path": "outputs/district_revision_audit/q1_common_support_checks.csv",
+      "bytes": 6264,
+      "sha256": "a67917922658a9a4c6ca8c0a3836460ddd88be9e596a565a31f8df6322d2f6b8"
+    },
+    {
+      "path": "outputs/district_revision_audit/q1_common_support_summary.json",
+      "bytes": 418,
+      "sha256": "f9715180bc637c4b01bf5a0bc95fa3e78df50b49298e5905f44aa91bce322d4e"
+    },
+    {
+      "path": "outputs/district_revision_audit/q3a_raster_checks.csv",
+      "bytes": 77480,
+      "sha256": "8b1842d4185efc067513b7c79247400294ffec4d16a52ffd94c940204af54610"
+    },
+    {
+      "path": "outputs/district_revision_audit/q3a_raster_summary.json",
+      "bytes": 299,
+      "sha256": "8944a3d12127b2f022191ae76542dc505b2df0916bbb505b6cc94293c0658583"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/STATISTICS_AUDIT.md",
+      "bytes": 2962,
+      "sha256": "85ef046239dd5844ca93b7249277c69f7b977de4071276bd1c17e350f0e0c169"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/check_statistics.py",
+      "bytes": 10187,
+      "sha256": "1534d10fc6eeb46770207491e794c441db950bf1cef20231feb1e4159ec9d947"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/failure_exit_test.json",
+      "bytes": 257,
+      "sha256": "0d8c2226a2cb4bf2b1cf819c535a568c333bded0657468b4b6a9b0a66c9079d6"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/final_source_check.json",
+      "bytes": 4177,
+      "sha256": "6598c4845d083e18b5b4e752b15a3c4f8bda8c810764c3e04095cdfe3c3b028a"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/independent_nearest_training_distances.csv",
+      "bytes": 58362,
+      "sha256": "c00f2c4c6160e1a8224c89802bccf1f00707b78b70a881809aeaa09defd688e5"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/statistical_checks.csv",
+      "bytes": 110037,
+      "sha256": "bf7f72879f2d4cdbf460212788b27e3dec62826e5e193fd81c2d418aee8a5416"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/statistical_summary.json",
+      "bytes": 1741,
+      "sha256": "7fa6d6f42699be86531b5ff415ec8ab971acfd8de7b1e815590e765b71d874ae"
+    },
+    {
+      "path": "outputs/district_revision_audit/stats_checks/visual_second.md",
+      "bytes": 2704,
+      "sha256": "137da03338d97183b2c201088d7ad6c2db887677e5b2db95237f9eb317be608a"
+    },
+    {
+      "path": "outputs/district_revision_audit/verify_new_raster_outputs.py",
+      "bytes": 7285,
+      "sha256": "8895f0cca58f584b0c289cca25e434b87b3b794e8ce23783c19363ceba361cf8"
+    },
+    {
+      "path": "outputs/district_revision_audit/verify_q1_common_support.py",
+      "bytes": 4554,
+      "sha256": "7f20fa2e475cd81e9678b8677f0783853e5d2358ac917bb9e7cc8ef992964a7e"
+    },
+    {
+      "path": "outputs/district_revision_audit/verify_q3a_aligned.py",
+      "bytes": 3451,
+      "sha256": "435a9fdba4ee5ff0a8aecc2ccaeef6ee06e350e716f6f6b4d0554c3acf6381d6"
+    }
+  ]
+}

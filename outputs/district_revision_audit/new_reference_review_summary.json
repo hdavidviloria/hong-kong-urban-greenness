@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED_DIAGNOSTIC_REVIEW",
+  "cases": 16,
+  "counts_of_visible_appearance": {
+    "impervious_or_built": 5,
+    "low_vegetation_like": 5,
+    "mixed_or_uncertain": 6
+  },
+  "selection": "Two held-out 2021 samples per district and original primary class, seed 908310, without inspecting index scores.",
+  "reference": "Independent Maxar high-resolution imagery served by Esri Wayback, release 2022-12-14.",
+  "acquisition_dates": [
+    "20210220",
+    "20210722",
+    "20211011",
+    "20211205"
+  ],
+  "native_resolution_m": [
+    0.46,
+    0.5
+  ],
+  "stated_positional_accuracy_m": 5,
+  "labels_changed": 0,
+  "accuracy_estimate": null,
+  "limitations": [
+    "Visible appearance categories are not correctness judgments or a confusion matrix.",
+    "WorldCover grassland cannot be established from green or brown texture alone; turf, dry soil, scrub and cultivated cover may be ambiguous.",
+    "A stated 5 m positional accuracy is material relative to a 10 m pixel, especially near mixed edges.",
+    "February and July references do not match the October\u2013December compositing season.",
+    "Sixteen stratified diagnostic sites, including nearby sites, do not constitute a representative independent accuracy benchmark.",
+    "Two AI-assisted visual readings are not independent expert or field validation."
+  ],
+  "source_samples_sha256": "f0e6786a16c73ff508da8e87c03b1762e5cb14e2c918377c62e8f112a4b3e346"
+}

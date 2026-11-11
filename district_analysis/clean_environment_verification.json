@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "python": "3.12.5 (v3.12.5:ff3bc82f7c9, Aug  7 2024, 05:32:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "python_executable": "district_analysis/.venv/bin/python",
+  "venv_created_from": "/usr/local/bin/python3 -m venv district_analysis/.venv",
+  "include_system_site_packages": false,
+  "inherited_pythonpath": false,
+  "direct_packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "matplotlib": "3.8.4",
+    "rasterio": "1.4.3",
+    "affine": "2.4.0",
+    "earthengine-api": "1.6.15",
+    "black": "24.8.0"
+  },
+  "module_sources": {
+    "rasterio": "isolated .venv site-packages/rasterio/__init__.py",
+    "numpy": "isolated .venv site-packages/numpy/__init__.py",
+    "pandas": "isolated .venv site-packages/pandas/__init__.py",
+    "scipy": "isolated .venv site-packages/scipy/__init__.py",
+    "matplotlib": "isolated .venv site-packages/matplotlib/__init__.py",
+    "affine": "isolated .venv site-packages/affine/__init__.py",
+    "ee": "isolated .venv site-packages/ee/__init__.py"
+  },
+  "affine_iteration_and_roundtrip_smoke": "PASS",
+  "crs_transform_smoke": "PASS",
+  "unit_tests_exit_code": 0,
+  "unit_tests_output": "test_auc_ties_and_classes (test_methods.DistrictMethods.test_auc_ties_and_classes) ... ok\ntest_config_matches_fixed_method (test_methods.DistrictMethods.test_config_matches_fixed_method) ... ok\ntest_coordinate_priority_stable (test_methods.DistrictMethods.test_coordinate_priority_stable) ... ok\ntest_insufficient_groups_remain_explicit (test_methods.DistrictMethods.test_insufficient_groups_remain_explicit) ... ok\ntest_q2_joint_cluster_bootstrap_preserves_constant_difference (test_methods.DistrictMethods.test_q2_joint_cluster_bootstrap_preserves_constant_difference) ... ok\ntest_q2_threshold_inclusivity (test_methods.DistrictMethods.test_q2_threshold_inclusivity) ... ok\ntest_split_global_and_deterministic (test_methods.DistrictMethods.test_split_global_and_deterministic) ... ok\ntest_threshold_is_actual_maximizer (test_methods.DistrictMethods.test_threshold_is_actual_maximizer) ... ok\ntest_unsupported_grid_edit_is_rejected (test_methods.DistrictMethods.test_unsupported_grid_edit_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.042s\n\nOK\n",
+  "pip_check_exit_code": 0,
+  "pip_check_output": "No broken requirements found.\n",
+  "tested_analysis_code_sha256": "1b48fcfe62dcb7b3897a629321a79b873113e5785f130deeddbb0acf48ce8480",
+  "scope": "Fresh isolated Python 3.12 dependency install, imports, local geometry transformations, unit tests. Not an authenticated EE network run."
+}

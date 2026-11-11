@@ -1,0 +1,21 @@
+{
+  "design_version": "districts-2026-11-10-v1",
+  "scope_status": "WORKING_DESIGN_NOT_FINAL_GROUP_APPROVAL",
+  "kowloon_district": "yau_tsim_mong_district",
+  "kowloon_choice_status": "PROVISIONAL_CONFIGURABLE_ASSUMPTION",
+  "kowloon_alternative": "sham_shui_po_district",
+  "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025],
+  "season_start": "10-01",
+  "season_end_exclusive": "01-01_NEXT_YEAR",
+  "crs": "EPSG:32650",
+  "grid_origin": [180000, 2520000],
+  "districts": {
+    "central_western_district": {"official_name": "Central and Western District", "source_region": "hong_kong_island"},
+    "yau_tsim_mong_district": {"official_name": "Yau Tsim Mong District", "source_region": "yau_tsim_mong_district"},
+    "sha_tin_district": {"official_name": "Sha Tin District", "source_region": "sha_tin_district"},
+    "yuen_long_district": {"official_name": "Yuen Long District", "source_region": "yuen_long_district", "note": "Includes Tin Shui Wai; not a separate independent fifth district or blanket peri-urban class."}
+  },
+  "q2": {"block_m": 500, "cluster_m": 2000, "valid_boundary_fraction_min": 0.5, "water_fraction_max": 0.1, "dense_built_min": 0.6, "mixed_built_min": 0.1, "mixed_built_max": 0.3, "annual_land_coverage_min": 0.7, "min_blocks_per_group": 5, "min_clusters_for_interval": 5},
+  "q3b": {"sample_block_m": 500, "split_block_m": 2000, "seed": 9083, "test_hash_buckets": 3, "purity_neighborhood_pixels": 3, "bootstrap_replicates": 2000, "buffer_sensitivity_m": [0, 100, 500, 1000]},
+  "reference_status": "ESA_WorldCover_2021_provisional_satellite_derived_labels_not_independent_ground_truth"
+}

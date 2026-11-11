@@ -1,0 +1,20 @@
+name: District analysis checks
+on:
+  push:
+    paths: ['district_analysis/**', 'outputs/district_revision_audit/stats_checks/**', '.github/workflows/district-checks.yml']
+  pull_request:
+    paths: ['district_analysis/**', 'outputs/district_revision_audit/stats_checks/**', '.github/workflows/district-checks.yml']
+permissions:
+  contents: read
+jobs:
+  offline-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r district_analysis/requirements.txt
+      - run: python -m unittest discover -s district_analysis/tests -v
+      - run: python outputs/district_revision_audit/stats_checks/check_statistics.py
