@@ -1,0 +1,13 @@
+district,omitted_month,common_pixels,full_six_month_common_pixels,mean2024,mean2025,difference_2025_minus_2024,interpretation
+Yau Tsim Mong District,10,68177,68177,0.20278862661215685,0.18122595654349377,-0.02156267006866308,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Yau Tsim Mong District,11,68177,68177,0.19128097255996449,0.17550498302306447,-0.015775989536900015,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Yau Tsim Mong District,12,68177,68177,0.19520730312937573,0.17856923006154904,-0.016638073067826692,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Central and Western District,10,114813,114813,0.5811972320559072,0.569921859801108,-0.011275372254799243,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Central and Western District,11,114813,114813,0.5737576237509472,0.5726105810131052,-0.0011470427378419412,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Central and Western District,12,114813,114813,0.5870339301706307,0.5356213091945058,-0.05141262097612487,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Sha Tin District,10,677638,677638,0.7149253315399811,0.6833475794692287,-0.03157775207075231,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Sha Tin District,11,677638,677638,0.710797973764634,0.70498825343824,-0.005809720326394041,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Sha Tin District,12,677638,677638,0.7168164423678014,0.6524492650842901,-0.06436717728351127,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Yuen Long District,10,532735,532735,0.6536638938003297,0.6322672329073801,-0.02139666089294967,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Yuen Long District,11,532735,532735,0.6478689994845389,0.6411990378586038,-0.006669961625935139,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"
+Yuen Long District,12,532735,532735,0.6601190381500049,0.6128980354640087,-0.04722100268599627,"Exploratory processing/window diagnostic; altered temporal support, not replacement estimate or causal test"

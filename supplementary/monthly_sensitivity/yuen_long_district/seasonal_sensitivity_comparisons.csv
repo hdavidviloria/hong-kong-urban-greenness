@@ -1,0 +1,6 @@
+district,support,method,pixels,mean2024,mean2025,difference_2025_minus_2024
+Yuen Long District,all_six_month_common,seasonal_median_reflectance,532735,0.6506219781415329,0.6337340872849998,-0.016887890856533083
+Yuen Long District,all_six_month_common,equal_weight_monthly_ndvi,532735,0.6562820659879659,0.6053081685805758,-0.05097389740739011
+Yuen Long District,balanced_shared_support,seasonal_median_reflectance,532611,0.6505707246011426,0.633683791805832,-0.016886932795310616
+Yuen Long District,balanced_shared_support,equal_weight_monthly_ndvi,532611,0.6562353052619254,0.6052709221233953,-0.050964383138530134
+Yuen Long District,balanced_shared_support,balanced_dates_seasonal_median,532611,0.6505707246011426,0.6426399924450655,-0.007930732156077092

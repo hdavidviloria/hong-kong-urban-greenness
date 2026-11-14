@@ -1,0 +1,44 @@
+{
+  "status": "COMPLETED",
+  "district": "Sha Tin District",
+  "collection": "Earth Search v1 sentinel-2-c1-l2a",
+  "boundary_sha256": "ab2123b5a48c2e39e29ce594a0c51590cf6081922ab2c5c14ff78338b788f760",
+  "script_sha256": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+  "grid": {
+    "crs": "EPSG:32650",
+    "transform": [
+      10.0,
+      0.0,
+      205570.0,
+      0.0,
+      -10.0,
+      2484060.0
+    ],
+    "width": 1176,
+    "height": 1036
+  },
+  "scope": "Supplementary 2024/2025 October-December monthly and observation-count sensitivity; not an exact original Earth Engine reproduction",
+  "scene_filter": "eo:cloud_cover < 30",
+  "masked_scl": [
+    0,
+    1,
+    3,
+    8,
+    9,
+    10,
+    11
+  ],
+  "reflectance": "DN * 0.0001 - 0.1; explicit Collection 1 per-asset metadata; mask source DN zero",
+  "composite": "Per-band median after SCL masking; all four composite reflectances within [0,1]; NDVI denominator >0.02",
+  "counts": "Unique acquisition dates with SCL-unmasked, non-nodata values in all four bands at each pixel; overlapping tiles OR-combined per date",
+  "count_limit": "Clear-count eligibility does not add a physical-range test to each single observation; physical-range validation is applied after compositing to match the original preprocessing order",
+  "common_support": "Fixed 2021 WorldCover nonwater >0, district pixel centres, finite NDVI in all six monthly composites",
+  "balanced_dates": "Within each month, minimum-total day-of-month distance assignment of the smaller date set to the larger; all tile items retained for chosen dates; not identical clear-pixel counts",
+  "storm_scope": "No storm-specific attribution or before/after claim. Q4 follows Ragasa, with seasonality and weather confounding.",
+  "outputs": {
+    "fixed2021_class_descriptive.csv": "ad1d6486bfe3713536ee2e0c00d4eb95cb5d75930016c316404a320b46de423d",
+    "monthly_ndvi_and_clear_counts.csv": "bd1a510d9651d9a952848d6bd6439d4e9faeef7daa541f22caa79ad3031360a4",
+    "matched_acquisition_dates.csv": "829dac304db30b7d62e3c9208bd36b0e0eaa4a6504735117517a1149bc76d47f",
+    "seasonal_sensitivity_comparisons.csv": "ca23b5d3b61dc3c46ca89bd42e0d85ec6ef1d968615fd4ab663619cabb38781a"
+  }
+}

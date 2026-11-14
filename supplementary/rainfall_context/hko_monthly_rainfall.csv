@@ -1,0 +1,7 @@
+year,month,rainfall_mm,rainfall_flag,normal_mm,source_url,source_location,checked_utc_date
+2024,10,11.3,numeric,120.3,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2024/mws202410.htm,Opening summary and Table 2,2026-11-14
+2024,11,194.1,numeric,39.3,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2024/mws202411.htm,Opening summary and Table 2,2026-11-14
+2024,12,,trace,28.8,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2024/mws202412.htm,Opening summary and Table 2,2026-11-14
+2025,10,31.2,numeric,120.3,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2025/mws202510.htm,Opening summary and Table 2,2026-11-14
+2025,11,7.0,numeric,39.3,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2025/mws202511.htm,Opening summary and Table 2,2026-11-14
+2025,12,6.5,numeric,28.8,https://www.hko.gov.hk/en/wxinfo/pastwx/mws2025/mws202512.htm,Opening summary and Table 2,2026-11-14

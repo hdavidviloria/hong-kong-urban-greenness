@@ -1,0 +1,10 @@
+{
+  "checks": 158,
+  "failed": 0,
+  "manifest_sha256": "c45398e874a7d8c8b39281eb1982cdbc84352e590e571dacba4883fe4f6785de",
+  "source_code_sha256": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+  "limitations": [
+    "Cached source reflectance values were not independently re-read from COGs.",
+    "Provider-specific diagnostic, not an exact reproduction of original EE or causal attribution."
+  ]
+}

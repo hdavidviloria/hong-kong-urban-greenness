@@ -1,0 +1,11 @@
+{
+  "district": "yuen_long_district",
+  "checks": 150,
+  "failed": 0,
+  "manifest_sha256": "49bd9a1f3ddd63e43a847c988224fe81100babca468c4b08c8b0951944009154",
+  "source_code_sha256": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+  "limitations": [
+    "Cached source reflectance values were not independently re-read from COGs.",
+    "Provider-specific diagnostic, not an exact reproduction of original EE or causal attribution."
+  ]
+}

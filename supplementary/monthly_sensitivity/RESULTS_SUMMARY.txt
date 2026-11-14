@@ -1,0 +1,85 @@
+2024/2025 monthly and observation-count sensitivity: supplementary pilot
+
+Main result
+The direction of the 2025 Q4 NDVI decline persists across the tested seasonal,
+equal-month, date-matched and leave-each-month-out variants. Its magnitude is
+not stable, and a pronounced November signal needs image-quality and
+environmental investigation. These results do not establish drought, storm
+damage, vegetation removal or any other cause.
+
+Monthly 2025 minus 2024 mean NDVI on each district's six-month common support
+District              October    November   December   Common land retained
+Central & Western     -0.03341    -0.08795    +0.00441     91.65%
+Yau Tsim Mong         -0.00876    -0.03048    -0.01868     97.22%
+Sha Tin               -0.00436    -0.19569    -0.00597     99.39%
+Yuen Long             -0.01526    -0.13360    -0.00406     38.83%
+
+Seasonal processing comparisons (2025 minus 2024)
+District              Q4 median   Equal-month   Matched-date Q4 median
+Central & Western     -0.01029     -0.03898      -0.01199
+Yau Tsim Mong         -0.01961     -0.01931      -0.01883
+Sha Tin               -0.02180     -0.06867      -0.02402
+Yuen Long             -0.01689     -0.05096      -0.00793
+These three columns use shared support within each district. For Yuen Long,
+the matched-date comparison excludes a further 124 pixels (532,611 remain);
+its monthly comparison uses 532,735 pixels. District supports are different
+populations, not a representative all-Hong-Kong sample.
+
+Observation counts
+YTM's November mean usable dates fell from 3.19 to 2.19; Sha Tin's from 3.16
+to 1.84. Yuen Long's October 2025 valid coverage is only 39.87%, despite Q4
+coverage above 99.99%. November 2024 has one eligible acquisition date in
+Yuen Long, so requiring at least three dates in every month leaves no pixels
+and no estimate. Other districts' minimum-three-date subsets are also much
+smaller and compositionally different, not a general fix for missing data.
+
+Exploratory leave-each-month-out diagnostic
+All twelve district/window differences remain negative. Omitting November
+gives C&W -0.00115, YTM -0.01578, Sha Tin -0.00581 and Yuen Long -0.00667.
+This changes the observation window and is not a replacement estimate or
+a causal test. It is not part of the main independent numerical-check count.
+
+Access and provenance
+The original Earth Engine session could not be used: its connected Mac was
+offline and this cloud workspace had no existing Earth Engine credentials.
+A public, credential-free Earth Search Collection 1 route worked, including
+actual Sentinel-2 COG pixel reads. The bounded pilot covers October-December
+2024 and 2025, four official districts, a fixed 10 m EPSG:32650 grid and fixed
+2021 WorldCover nonwater mask. Boundary SHA matches the audited project.
+Scene cloud <30%, the original SCL exclusions, per-band median reflectance
+before NDVI, physical composite range and denominator tests are retained.
+Collection 1's explicit DN scale and offset are applied. Annual-available
+pilot means agree with original EE district means within 0.000062 NDVI, but
+small reprojection/mask differences mean this is not an exact reproduction.
+
+Limitations
+Date counts collapse overlapping tiles per date. Composites still weight
+tile items; matching dates does not equalize every pixel's clear count or
+tile weight. Monthly common support selects locations with sufficient data.
+SCL screening does not guarantee freedom from residual cloud, haze, shadow,
+illumination or atmospheric artefacts. Fixed 2021 labels are not annual
+land-cover truth. No inferential p-values or confidence intervals are added.
+
+Storm screen
+A catalogue-only 10-23 September versus 25 September-8 October 2025 screen
+found 4 pre/3 post dates for C&W, YTM and Sha Tin, but 3 pre/0 post for Yuen
+Long under the same cloud filter. No storm-impact estimate was made. Pixel
+coverage for these windows was not evaluated; Mitag also preceded Ragasa.
+
+Verification and files
+All four districts passed 996 independent numerical/manifest checks with
+zero failures, plus 24 fresh COG band-window checks with zero failures.
+See independent_audit/aggregate.json for the complete counts and scope.
+The main audit independently recomputes composites/counts from cached
+reflectances; 24 fresh small COG band-window checks additionally verify
+source-to-cache values. This is numerical QA, not independent environmental
+validation. Scripts, selected-item metadata, requirements, per-district
+manifests and derived arrays are retained alongside CSVs. The plot
+monthly_ndvi_change_diagnostic.png was visually checked. No canonical
+project output, report, repository or remote service was modified.
+
+Primary source links
+https://github.com/Element84/earth-search/blob/main/docs/collections/sentinel-2-l2a.md
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-c1-l2a
+https://esa-worldcover.org/en/data-access
+https://www.hko.gov.hk/en/wxinfo/pastwx/mws2025/mws202509.htm

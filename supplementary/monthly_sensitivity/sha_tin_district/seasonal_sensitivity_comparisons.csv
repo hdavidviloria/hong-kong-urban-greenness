@@ -1,0 +1,8 @@
+district,support,method,pixels,mean2024,mean2025,difference_2025_minus_2024
+Sha Tin District,all_six_month_common,seasonal_median_reflectance,677638,0.7138895598163023,0.6920847208093828,-0.02180483900691954
+Sha Tin District,all_six_month_common,equal_weight_monthly_ndvi,677638,0.7149806720053853,0.6463090539099177,-0.06867161809546762
+Sha Tin District,common_min3_dates_every_month,seasonal_median_reflectance,113423,0.8005050248067903,0.7819081718476231,-0.018596852959167243
+Sha Tin District,common_min3_dates_every_month,equal_weight_monthly_ndvi,113423,0.8018779826111491,0.7211280097374035,-0.08074997287374552
+Sha Tin District,balanced_shared_support,seasonal_median_reflectance,677638,0.7138895598163023,0.6920847208093828,-0.02180483900691954
+Sha Tin District,balanced_shared_support,equal_weight_monthly_ndvi,677638,0.7149806720053853,0.6463090539099177,-0.06867161809546762
+Sha Tin District,balanced_shared_support,balanced_dates_seasonal_median,677638,0.7138895598163023,0.6898693888350586,-0.02402017098124376

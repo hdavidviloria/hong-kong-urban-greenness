@@ -1,0 +1,13 @@
+{
+  "q4_2025_mm": 44.7,
+  "q4_normal_mm": 188.4,
+  "q4_2025_percent_of_normal": 23.726114649681527,
+  "q4_2025_percent_below_normal": 76.27388535031847,
+  "monthly_2025_minus_2024_mm": {
+    "10": 19.9,
+    "11": -187.1,
+    "12": null
+  },
+  "december_comparison": "2024 trace; 2025 6.5 mm. Exact difference not computed.",
+  "scope": "HKO monthly station-level context, not district rainfall or causal attribution."
+}

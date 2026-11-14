@@ -1,0 +1,11 @@
+{
+  "district": "central_and_western_district",
+  "checks": 158,
+  "failed": 0,
+  "manifest_sha256": "5cf9c7d98cc5d7fbb5494c5baeedc273d3f258d088953651ceb967f5aeea1729",
+  "source_code_sha256": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+  "limitations": [
+    "Cached source reflectance values were not independently re-read from COGs.",
+    "Provider-specific diagnostic, not an exact reproduction of original EE or causal attribution."
+  ]
+}

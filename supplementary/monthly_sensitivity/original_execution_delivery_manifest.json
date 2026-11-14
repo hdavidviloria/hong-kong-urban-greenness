@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETED_FOUR_DISTRICT_SIX_MONTH_PILOT",
+  "original_outputs_modified": false,
+  "new_remote_exports_or_writes": false,
+  "scope": "2024 and 2025 October-December, plus catalogue-only storm feasibility",
+  "files": {
+    "RESULTS_SUMMARY.txt": "74168c0c2b1a1a829d3947e76f26204f9b605f9dd298120690bfb3d548a1ce0e",
+    "all_monthly_ndvi_and_clear_counts.csv": "cc98232b1df5e3fb8e362b70fdde668f28220c9e0d35f9b13611b4e0c66a1280",
+    "all_seasonal_sensitivities.csv": "30e2ee17d32f0d99031f000c2feff8f234cb17f0b871c4552cc3c8019b43fbad",
+    "catalog.py": "1153aaa7ca95a768f5afe6b2766558632c6065eeba9335eadd6deebf7571fb25",
+    "district_summary.csv": "66d3e5a1283205354c415e3754be9cfab3774de364efe271e22ff56f6df7a9c6",
+    "leave_one_month_out.csv": "52ea809329b5c063d3ccc2cad2cd057b1651dfb1ec89f21e6f644ff031d7ddec",
+    "leave_one_month_out.py": "6d144b47ca6cd04d498cdb59e570607d33a1d5ec7051fee4167fe0b8ac04a496",
+    "monthly_catalog_counts.csv": "d7baf0822f67df7d8e97d42510379845bd6168c211f852ccad0f9a3bb7320114",
+    "monthly_ndvi_change_diagnostic.png": "531968e349eb47b0086ab1227f465a8ebd3572039c82f5c55f8b6cbdf7d84619",
+    "monthly_pilot.py": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+    "original_annual_comparison.csv": "85877ba143a7f5c7f463ae30eb14d1c068f533b224472726de99614ef4ea74fe",
+    "original_q1_annual.csv": "c09390b6d8197551a7437d605f94edf8a2e7eaaa3fe7778dcbe41302f550f229",
+    "requirements-executed.txt": "8902171783b55f3164d4e2e4a070ef1b8e94e051d910da07479e43aebedf4e3f",
+    "storm_availability.py": "e22c49badb9a4ec771160d4bbd55c08048a00eabb6e250ddbfda5a58ce3d4c02",
+    "storm_availability_only.csv": "0408a9bca4f4199c4cbfcf9654d42dc22cc08c5cbf20bd5dcb45b9ffd6e2e13c",
+    "summarize.py": "182a7d5be132fdec840bda115035a143f3deeae7d9f779ca46b5459192312071"
+  },
+  "verification": {
+    "numerical_manifest_checks": 996,
+    "failures": 0,
+    "fresh_cog_band_window_checks": 24,
+    "fresh_cog_failures": 0,
+    "leave_one_month_out_independently_audited": false
+  }
+}

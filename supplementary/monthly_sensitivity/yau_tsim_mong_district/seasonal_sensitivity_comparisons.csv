@@ -1,0 +1,8 @@
+district,support,method,pixels,mean2024,mean2025,difference_2025_minus_2024
+Yau Tsim Mong District,all_six_month_common,seasonal_median_reflectance,68177,0.19755287770726193,0.17793826398315354,-0.019614613724108387
+Yau Tsim Mong District,all_six_month_common,equal_weight_monthly_ndvi,68177,0.1980714062738322,0.17876173172397894,-0.019309674549853273
+Yau Tsim Mong District,common_min3_dates_every_month,seasonal_median_reflectance,21510,0.17972452996902463,0.16259114066212385,-0.01713338930690078
+Yau Tsim Mong District,common_min3_dates_every_month,equal_weight_monthly_ndvi,21510,0.18033526947756007,0.164990026630341,-0.015345242847219054
+Yau Tsim Mong District,balanced_shared_support,seasonal_median_reflectance,68177,0.19755287770726193,0.17793826398315354,-0.019614613724108387
+Yau Tsim Mong District,balanced_shared_support,equal_weight_monthly_ndvi,68177,0.1980714062738322,0.17876173172397894,-0.019309674549853273
+Yau Tsim Mong District,balanced_shared_support,balanced_dates_seasonal_median,68177,0.19755287770726193,0.1787253278277901,-0.018827549879471828

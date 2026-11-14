@@ -1,0 +1,20 @@
+[
+  {
+    "file": "catalog.py",
+    "executed_sha256": "1153aaa7ca95a768f5afe6b2766558632c6065eeba9335eadd6deebf7571fb25",
+    "portable_sha256": "f56e2bfd5c4b0c13dc24163cee4da80e67d665e955f4d0bc7f03e8d2d6c9e825",
+    "changes": "Only local path resolution; COG checker also uses default trusted CA bundle when SSL_CERT_FILE is absent. No numerical algorithm change."
+  },
+  {
+    "file": "independent_audit/check.py",
+    "executed_sha256": "3f4a729364e55ca400000b990fe8df1e5b4484227e258b2916b88a4a5c83617e",
+    "portable_sha256": "23fcee03c6eef6dab767424936f74bb37214796dc090c5dd2498c826cb6cd0e8",
+    "changes": "Only local path resolution; COG checker also uses default trusted CA bundle when SSL_CERT_FILE is absent. No numerical algorithm change."
+  },
+  {
+    "file": "independent_audit/cog_check.py",
+    "executed_sha256": "7b2051a88ae7f3f48af5490462f07952ddebd0d4cb1425301c6461ac6e960de0",
+    "portable_sha256": "e98f6a3f862b5771d9ab8f97cd9d8fbdb59fd64cb58709c12d960272dd13374d",
+    "changes": "Only local path resolution; COG checker also uses default trusted CA bundle when SSL_CERT_FILE is absent. No numerical algorithm change."
+  }
+]

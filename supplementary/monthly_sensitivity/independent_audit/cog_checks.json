@@ -1,0 +1,273 @@
+{
+  "checks": 24,
+  "failed": 0,
+  "window_size": "8x8",
+  "scenes": 2,
+  "method": "Fresh HTTPS COG window reads of SCL and four optical bands; TLS verification retained; compare metadata-scaled and SCL-masked pixels to cached values.",
+  "results": [
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "blue",
+      "row": 114,
+      "col": 232,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "green",
+      "row": 114,
+      "col": 232,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "red",
+      "row": 114,
+      "col": 232,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "nir",
+      "row": 114,
+      "col": 232,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "blue",
+      "row": 206,
+      "col": 178,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "green",
+      "row": 206,
+      "col": 178,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "red",
+      "row": 206,
+      "col": 178,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "nir",
+      "row": 206,
+      "col": 178,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "blue",
+      "row": 269,
+      "col": 245,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "green",
+      "row": 269,
+      "col": 245,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "red",
+      "row": 269,
+      "col": 245,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2A_T50QKK_20241231T025456_L2A",
+      "year": 2024,
+      "band": "nir",
+      "row": 269,
+      "col": 245,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "blue",
+      "row": 177,
+      "col": 279,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "green",
+      "row": 177,
+      "col": 279,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "red",
+      "row": 177,
+      "col": 279,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "nir",
+      "row": 177,
+      "col": 279,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "blue",
+      "row": 237,
+      "col": 123,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "green",
+      "row": 237,
+      "col": 123,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "red",
+      "row": 237,
+      "col": 123,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "nir",
+      "row": 237,
+      "col": 123,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "blue",
+      "row": 280,
+      "col": 295,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "green",
+      "row": 280,
+      "col": 295,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "red",
+      "row": 280,
+      "col": 295,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "scene": "S2C_T50QKK_20251229T030136_L2A",
+      "year": 2025,
+      "band": "nir",
+      "row": 280,
+      "col": 295,
+      "pixels": 64,
+      "finite_pixels": 64,
+      "max_abs_difference": 0.0,
+      "passed": true
+    }
+  ]
+}

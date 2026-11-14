@@ -1,0 +1,11 @@
+{
+  "district": "sha_tin_district",
+  "checks": 158,
+  "failed": 0,
+  "manifest_sha256": "10e1e460e2c0a0796cdc8cb4c28f5b2f0831521437940bf4b3b3f07d893ead5d",
+  "source_code_sha256": "d4665961786ca5154cffa7515f97f81f770dd2f86202a0c72b082de7a3b7135a",
+  "limitations": [
+    "Cached source reflectance values were not independently re-read from COGs.",
+    "Provider-specific diagnostic, not an exact reproduction of original EE or causal attribution."
+  ]
+}

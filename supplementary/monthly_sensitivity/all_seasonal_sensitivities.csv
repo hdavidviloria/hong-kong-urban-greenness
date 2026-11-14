@@ -1,0 +1,27 @@
+district,support,method,pixels,mean2024,mean2025,difference_2025_minus_2024
+Central and Western District,all_six_month_common,seasonal_median_reflectance,114813,0.5792285699643343,0.5689340360642233,-0.0102945339001109
+Central and Western District,all_six_month_common,equal_weight_monthly_ndvi,114813,0.5817123167362879,0.5427294107302415,-0.0389829060060463
+Central and Western District,common_min3_dates_every_month,seasonal_median_reflectance,19705,0.76213437767323,0.756367119227602,-0.0057672584456279
+Central and Western District,common_min3_dates_every_month,equal_weight_monthly_ndvi,19705,0.760008650046509,0.7486154027419231,-0.0113932473045859
+Central and Western District,balanced_shared_support,seasonal_median_reflectance,114813,0.5792285699643343,0.5689340360642233,-0.0102945339001109
+Central and Western District,balanced_shared_support,equal_weight_monthly_ndvi,114813,0.5817123167362879,0.5427294107302415,-0.0389829060060463
+Central and Western District,balanced_shared_support,balanced_dates_seasonal_median,114813,0.5792285699643343,0.5672358646363016,-0.0119927053280326
+Yau Tsim Mong District,all_six_month_common,seasonal_median_reflectance,68177,0.1975528777072619,0.1779382639831535,-0.0196146137241083
+Yau Tsim Mong District,all_six_month_common,equal_weight_monthly_ndvi,68177,0.1980714062738322,0.1787617317239789,-0.0193096745498532
+Yau Tsim Mong District,common_min3_dates_every_month,seasonal_median_reflectance,21510,0.1797245299690246,0.1625911406621238,-0.0171333893069007
+Yau Tsim Mong District,common_min3_dates_every_month,equal_weight_monthly_ndvi,21510,0.18033526947756,0.164990026630341,-0.015345242847219
+Yau Tsim Mong District,balanced_shared_support,seasonal_median_reflectance,68177,0.1975528777072619,0.1779382639831535,-0.0196146137241083
+Yau Tsim Mong District,balanced_shared_support,equal_weight_monthly_ndvi,68177,0.1980714062738322,0.1787617317239789,-0.0193096745498532
+Yau Tsim Mong District,balanced_shared_support,balanced_dates_seasonal_median,68177,0.1975528777072619,0.1787253278277901,-0.0188275498794718
+Sha Tin District,all_six_month_common,seasonal_median_reflectance,677638,0.7138895598163023,0.6920847208093828,-0.0218048390069195
+Sha Tin District,all_six_month_common,equal_weight_monthly_ndvi,677638,0.7149806720053853,0.6463090539099177,-0.0686716180954676
+Sha Tin District,common_min3_dates_every_month,seasonal_median_reflectance,113423,0.8005050248067903,0.7819081718476231,-0.0185968529591672
+Sha Tin District,common_min3_dates_every_month,equal_weight_monthly_ndvi,113423,0.8018779826111491,0.7211280097374035,-0.0807499728737455
+Sha Tin District,balanced_shared_support,seasonal_median_reflectance,677638,0.7138895598163023,0.6920847208093828,-0.0218048390069195
+Sha Tin District,balanced_shared_support,equal_weight_monthly_ndvi,677638,0.7149806720053853,0.6463090539099177,-0.0686716180954676
+Sha Tin District,balanced_shared_support,balanced_dates_seasonal_median,677638,0.7138895598163023,0.6898693888350586,-0.0240201709812437
+Yuen Long District,all_six_month_common,seasonal_median_reflectance,532735,0.6506219781415329,0.6337340872849998,-0.016887890856533
+Yuen Long District,all_six_month_common,equal_weight_monthly_ndvi,532735,0.6562820659879659,0.6053081685805758,-0.0509738974073901
+Yuen Long District,balanced_shared_support,seasonal_median_reflectance,532611,0.6505707246011426,0.633683791805832,-0.0168869327953106
+Yuen Long District,balanced_shared_support,equal_weight_monthly_ndvi,532611,0.6562353052619254,0.6052709221233953,-0.0509643831385301
+Yuen Long District,balanced_shared_support,balanced_dates_seasonal_median,532611,0.6505707246011426,0.6426399924450655,-0.007930732156077

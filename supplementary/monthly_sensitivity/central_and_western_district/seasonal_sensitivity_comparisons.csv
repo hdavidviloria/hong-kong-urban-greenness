@@ -1,0 +1,8 @@
+district,support,method,pixels,mean2024,mean2025,difference_2025_minus_2024
+Central and Western District,all_six_month_common,seasonal_median_reflectance,114813,0.5792285699643343,0.5689340360642233,-0.010294533900110925
+Central and Western District,all_six_month_common,equal_weight_monthly_ndvi,114813,0.5817123167362879,0.5427294107302415,-0.03898290600604637
+Central and Western District,common_min3_dates_every_month,seasonal_median_reflectance,19705,0.76213437767323,0.756367119227602,-0.005767258445627976
+Central and Western District,common_min3_dates_every_month,equal_weight_monthly_ndvi,19705,0.760008650046509,0.7486154027419231,-0.011393247304585907
+Central and Western District,balanced_shared_support,seasonal_median_reflectance,114813,0.5792285699643343,0.5689340360642233,-0.010294533900110925
+Central and Western District,balanced_shared_support,equal_weight_monthly_ndvi,114813,0.5817123167362879,0.5427294107302415,-0.03898290600604637
+Central and Western District,balanced_shared_support,balanced_dates_seasonal_median,114813,0.5792285699643343,0.5672358646363016,-0.011992705328032649
