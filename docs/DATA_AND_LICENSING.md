@@ -11,9 +11,15 @@
 
 Attribute Copernicus Sentinel data, USGS Landsat, ESA WorldCover and the Hong Kong boundary provider in outputs derived from their material. Refer to the current official provider terms for the exact attribution and redistribution conditions. ESA WorldCover 2021 v200 is provided under CC BY 4.0; see its official documentation for the required citation. This repository does not replace source terms or guarantee all downstream uses are permitted.
 
-## Deliberate exclusions
+## Supplementary sources
 
-Raw satellite rasters, basemap/reference tiles and boundary downloads are not bundled. Neither are course materials, proposal PDFs, presentation/report artifacts or private group messages. An incomplete third-party imagery-fetching helper is excluded. The included numeric tables are project-derived review outputs, not the raw source products or independently verified ground truth.
+- **District boundaries:** [Home Affairs Department district boundary JSON, via DATA.GOV.HK](https://data.gov.hk/en-data/dataset/hk-had-json1-hong-kong-administrative-boundaries/resource/c3810fd6-7b47-40f8-91bc-3e5bc9618cc8). Credit the Government of the Hong Kong Special Administrative Region, the Home Affairs Department and DATA.GOV.HK. The Government and any relevant rights holders retain their rights. See the [DATA.GOV.HK terms](https://data.gov.hk/en/terms-and-conditions).
+- **Terrain:** [5 m Digital Terrain Model, Lands Department via DATA.GOV.HK](https://data.gov.hk/en-data/dataset/hk-landsd-openmap-5m-grid-dtm). The original DTM is not bundled.
+- **Rainfall:** Hong Kong Observatory, Government of the Hong Kong Special Administrative Region. The six [source links and values](../supplementary/rainfall_context/hko_monthly_rainfall.csv) are for the Observatory station, not individual study districts. See the [Observatory’s conditions for reuse](https://www.hko.gov.hk/en/appweb/applink.htm). This project is not endorsed by the source agencies.
+
+## What is not included
+
+Raw satellite rasters and basemap/reference tiles are not bundled. The monthly supplement includes the exact Home Affairs Department district boundary snapshot used in that analysis. The rainfall supplement contains six monthly observations and their normals transcribed from the Hong Kong Observatory. The repository also excludes course materials, proposal PDFs, presentation/report artifacts or private group messages. An incomplete third-party imagery-fetching helper is excluded. The included numeric tables are project-derived review outputs, not the raw source products or independently verified ground truth.
 
 Private cloud project names, Drive file/folder links and IDs, task IDs, credentials and absolute workstation paths are stripped from the public snapshot. Sanitized IDs are placeholders, not working download references. The source manifest is a provenance/checksum aid, not a grant of access.
 
